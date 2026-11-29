@@ -637,11 +637,27 @@
     ],
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a mechanical fuel injection pump with six injector lines. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T16:15:48.373Z",
-    "status": "pending"
+    "status": "accepted"
+   },
+   {
+    "file": ".art/apex/raw/part.a01.v2.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a mechanical fuel injection pump with six injector lines. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:31:47.841Z",
+    "status": "rejected",
+    "note": "unrequested repaint of a shipped picture"
    }
   ],
   "pick": ".art/apex/raw/part.a01.v1.png",
-  "status": "pending"
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 16544
  },
  "part.a02": {
   "family": "part",
@@ -654,11 +670,27 @@
     ],
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: an overdrive unit: a compact cylindrical gearbox extension. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T16:15:48.375Z",
-    "status": "pending"
+    "status": "accepted"
+   },
+   {
+    "file": ".art/apex/raw/part.a02.v2.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: an overdrive unit: a compact cylindrical gearbox extension. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:31:47.848Z",
+    "status": "rejected",
+    "note": "unrequested repaint of a shipped picture"
    }
   ],
   "pick": ".art/apex/raw/part.a02.v1.png",
-  "status": "pending"
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 11820
  },
  "part.a03": {
   "family": "part",
@@ -671,11 +703,27 @@
     ],
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a thick ventilated brake disc showing internal cooling vanes. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T16:18:19.226Z",
-    "status": "pending"
+    "status": "accepted"
+   },
+   {
+    "file": ".art/apex/raw/part.a03.v2.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a thick ventilated brake disc showing internal cooling vanes. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:33:40.902Z",
+    "status": "rejected",
+    "note": "unrequested repaint of a shipped picture"
    }
   ],
   "pick": ".art/apex/raw/part.a03.v1.png",
-  "status": "pending"
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 12050
  },
  "part.a04": {
   "family": "part",
@@ -688,11 +736,27 @@
     ],
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a dry-sump oil tank with hoses and a dipstick. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T16:18:19.229Z",
-    "status": "pending"
+    "status": "accepted"
+   },
+   {
+    "file": ".art/apex/raw/part.a04.v2.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a dry-sump oil tank with hoses and a dipstick. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:33:40.907Z",
+    "status": "rejected",
+    "note": "unrequested repaint of a shipped picture"
    }
   ],
   "pick": ".art/apex/raw/part.a04.v1.png",
-  "status": "pending"
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 12840
  },
  "part.a05": {
   "family": "part",
@@ -705,11 +769,27 @@
     ],
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: two matching side radiators mounted as a pair. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T16:18:19.233Z",
-    "status": "pending"
+    "status": "accepted"
+   },
+   {
+    "file": ".art/apex/raw/part.a05.v2.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: two matching side radiators mounted as a pair. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:33:40.912Z",
+    "status": "rejected",
+    "note": "unrequested repaint of a shipped picture"
    }
   ],
   "pick": ".art/apex/raw/part.a05.v1.png",
-  "status": "pending"
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 11384
  },
  "part.a06": {
   "family": "part",
@@ -722,11 +802,27 @@
     ],
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a limited-slip differential casing with its cover removed showing gears. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T16:18:19.239Z",
-    "status": "pending"
+    "status": "accepted"
+   },
+   {
+    "file": ".art/apex/raw/part.a06.v2.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a limited-slip differential casing with its cover removed showing gears. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:33:40.917Z",
+    "status": "rejected",
+    "note": "unrequested repaint of a shipped picture"
    }
   ],
   "pick": ".art/apex/raw/part.a06.v1.png",
-  "status": "pending"
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 17642
  },
  "part.a07": {
   "family": "part",
@@ -739,11 +835,27 @@
     ],
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a pair of flat aluminium side skirts with rivets. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T16:20:41.600Z",
-    "status": "pending"
+    "status": "accepted"
+   },
+   {
+    "file": ".art/apex/raw/part.a07.v2.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a pair of flat aluminium side skirts with rivets. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:35:46.846Z",
+    "status": "rejected",
+    "note": "unrequested repaint of a shipped picture"
    }
   ],
   "pick": ".art/apex/raw/part.a07.v1.png",
-  "status": "pending"
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 5766
  },
  "part.a08": {
   "family": "part",
@@ -756,11 +868,27 @@
     ],
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a supercharger with a belt pulley and finned casing. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T16:20:41.602Z",
-    "status": "pending"
+    "status": "accepted"
+   },
+   {
+    "file": ".art/apex/raw/part.a08.v2.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a supercharger with a belt pulley and finned casing. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:35:46.850Z",
+    "status": "rejected",
+    "note": "unrequested repaint of a shipped picture"
    }
   ],
   "pick": ".art/apex/raw/part.a08.v1.png",
-  "status": "pending"
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 16150
  },
  "part.a09": {
   "family": "part",
@@ -773,11 +901,27 @@
     ],
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a slim nitrous bottle with a valve and gauge, strapped in a bracket. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T16:20:41.605Z",
-    "status": "pending"
+    "status": "accepted"
+   },
+   {
+    "file": ".art/apex/raw/part.a09.v2.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a slim nitrous bottle with a valve and gauge, strapped in a bracket. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:35:46.854Z",
+    "status": "rejected",
+    "note": "unrequested repaint of a shipped picture"
    }
   ],
   "pick": ".art/apex/raw/part.a09.v1.png",
-  "status": "pending"
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 9192
  },
  "part.a10": {
   "family": "part",
@@ -790,11 +934,27 @@
     ],
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a sequential gear linkage: a short straight lever on a ratchet rod. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T16:20:41.607Z",
-    "status": "pending"
+    "status": "accepted"
+   },
+   {
+    "file": ".art/apex/raw/part.a10.v2.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a sequential gear linkage: a short straight lever on a ratchet rod. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:35:46.858Z",
+    "status": "rejected",
+    "note": "unrequested repaint of a shipped picture"
    }
   ],
   "pick": ".art/apex/raw/part.a10.v1.png",
-  "status": "pending"
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 8230
  },
  "part.a11": {
   "family": "part",
@@ -807,11 +967,27 @@
     ],
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a heat exchanger: stacked thin copper plates with pipe stubs. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T16:23:25.778Z",
-    "status": "pending"
+    "status": "accepted"
+   },
+   {
+    "file": ".art/apex/raw/part.a11.v2.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a heat exchanger: stacked thin copper plates with pipe stubs. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:37:43.643Z",
+    "status": "rejected",
+    "note": "unrequested repaint of a shipped picture"
    }
   ],
   "pick": ".art/apex/raw/part.a11.v1.png",
-  "status": "pending"
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 14434
  },
  "part.a12": {
   "family": "part",
@@ -844,11 +1020,27 @@
     ],
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a clipboard holding a lap chart and a pencil. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T16:23:25.781Z",
-    "status": "pending"
+    "status": "accepted"
+   },
+   {
+    "file": ".art/apex/raw/part.a13.v2.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a clipboard holding a lap chart and a pencil. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:37:43.647Z",
+    "status": "rejected",
+    "note": "unrequested repaint of a shipped picture"
    }
   ],
   "pick": ".art/apex/raw/part.a13.v1.png",
-  "status": "pending"
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 14086
  },
  "part.a14": {
   "family": "part",
@@ -861,11 +1053,27 @@
     ],
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a black pit signalling board with blank chalk squares on a handle. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T16:23:25.783Z",
-    "status": "pending"
+    "status": "accepted"
+   },
+   {
+    "file": ".art/apex/raw/part.a14.v2.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a black pit signalling board with blank chalk squares on a handle. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:37:43.651Z",
+    "status": "rejected",
+    "note": "unrequested repaint of a shipped picture"
    }
   ],
   "pick": ".art/apex/raw/part.a14.v1.png",
-  "status": "pending"
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 8752
  },
  "part.a15": {
   "family": "part",
@@ -878,11 +1086,27 @@
     ],
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a works racing engine with a crackle-black cam cover and polished intake stacks. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T16:23:25.786Z",
-    "status": "pending"
+    "status": "accepted"
+   },
+   {
+    "file": ".art/apex/raw/part.a15.v2.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a works racing engine with a crackle-black cam cover and polished intake stacks. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:37:43.656Z",
+    "status": "rejected",
+    "note": "unrequested repaint of a shipped picture"
    }
   ],
   "pick": ".art/apex/raw/part.a15.v1.png",
-  "status": "pending"
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 18670
  },
  "part.a16": {
   "family": "part",
@@ -895,11 +1119,27 @@
     ],
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: three forged racing pistons with rings and connecting rods. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T16:26:07.789Z",
-    "status": "pending"
+    "status": "accepted"
+   },
+   {
+    "file": ".art/apex/raw/part.a16.v2.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: three forged racing pistons with rings and connecting rods. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:40:07.413Z",
+    "status": "rejected",
+    "note": "unrequested repaint of a shipped picture"
    }
   ],
   "pick": ".art/apex/raw/part.a16.v1.png",
-  "status": "pending"
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 13764
  },
  "part.a17": {
   "family": "part",
@@ -912,11 +1152,27 @@
     ],
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a tubular spaceframe chassis section, welded triangulated tubes. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T16:26:07.792Z",
-    "status": "pending"
+    "status": "accepted"
+   },
+   {
+    "file": ".art/apex/raw/part.a17.v2.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a tubular spaceframe chassis section, welded triangulated tubes. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:40:07.416Z",
+    "status": "rejected",
+    "note": "unrequested repaint of a shipped picture"
    }
   ],
   "pick": ".art/apex/raw/part.a17.v1.png",
-  "status": "pending"
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 14658
  },
  "part.a18": {
   "family": "part",
@@ -929,11 +1185,27 @@
     ],
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a cylinder head cut-away showing polished intake ports. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T16:26:07.794Z",
-    "status": "pending"
+    "status": "accepted"
+   },
+   {
+    "file": ".art/apex/raw/part.a18.v2.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a cylinder head cut-away showing polished intake ports. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:40:07.421Z",
+    "status": "rejected",
+    "note": "unrequested repaint of a shipped picture"
    }
   ],
   "pick": ".art/apex/raw/part.a18.v1.png",
-  "status": "pending"
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 13300
  },
  "part.a19": {
   "family": "part",
@@ -946,11 +1218,27 @@
     ],
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a throttle cable assembly with a return spring and pulley. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T16:26:07.796Z",
-    "status": "pending"
+    "status": "accepted"
+   },
+   {
+    "file": ".art/apex/raw/part.a19.v2.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a throttle cable assembly with a return spring and pulley. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:40:07.426Z",
+    "status": "rejected",
+    "note": "unrequested repaint of a shipped picture"
    }
   ],
   "pick": ".art/apex/raw/part.a19.v1.png",
-  "status": "pending"
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 11744
  },
  "part.a20": {
   "family": "part",
@@ -963,11 +1251,27 @@
     ],
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a cold-air intake box with a wide scoop mouth. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T16:28:44.595Z",
-    "status": "pending"
+    "status": "accepted"
+   },
+   {
+    "file": ".art/apex/raw/part.a20.v2.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a cold-air intake box with a wide scoop mouth. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:42:14.541Z",
+    "status": "rejected",
+    "note": "unrequested repaint of a shipped picture"
    }
   ],
   "pick": ".art/apex/raw/part.a20.v1.png",
-  "status": "pending"
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 10482
  },
  "part.a21": {
   "family": "part",
@@ -980,11 +1284,27 @@
     ],
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a folded track map sketch with pencilled racing lines and an eraser. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T16:28:44.599Z",
-    "status": "pending"
+    "status": "accepted"
+   },
+   {
+    "file": ".art/apex/raw/part.a21.v2.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a folded track map sketch with pencilled racing lines and an eraser. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:42:14.545Z",
+    "status": "rejected",
+    "note": "unrequested repaint of a shipped picture"
    }
   ],
   "pick": ".art/apex/raw/part.a21.v1.png",
-  "status": "pending"
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 13354
  },
  "part.a22": {
   "family": "part",
@@ -997,11 +1317,27 @@
     ],
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a mechanic’s open red toolbox with spanners and a rag. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T16:28:44.603Z",
-    "status": "pending"
+    "status": "accepted"
+   },
+   {
+    "file": ".art/apex/raw/part.a22.v2.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a mechanic’s open red toolbox with spanners and a rag. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:42:14.550Z",
+    "status": "rejected",
+    "note": "unrequested repaint of a shipped picture"
    }
   ],
   "pick": ".art/apex/raw/part.a22.v1.png",
-  "status": "pending"
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 13846
  },
  "part.a23": {
   "family": "part",
@@ -1014,11 +1350,27 @@
     ],
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a driver’s flask and a folded towel on an upturned crate. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T16:28:44.605Z",
-    "status": "pending"
+    "status": "accepted"
+   },
+   {
+    "file": ".art/apex/raw/part.a23.v2.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a driver’s flask and a folded towel on an upturned crate. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:42:14.554Z",
+    "status": "rejected",
+    "note": "unrequested repaint of a shipped picture"
    }
   ],
   "pick": ".art/apex/raw/part.a23.v1.png",
-  "status": "pending"
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 12748
  },
  "part.a24": {
   "family": "part",
@@ -1032,10 +1384,25 @@
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a launch control lever with a chequered knob on a quadrant. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T16:31:18.047Z",
     "status": "pending"
+   },
+   {
+    "file": ".art/apex/raw/part.a24.v2.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a launch control lever with a chequered knob on a quadrant. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:44:05.582Z",
+    "status": "accepted"
    }
   ],
-  "pick": ".art/apex/raw/part.a24.v1.png",
-  "status": "pending"
+  "pick": ".art/apex/raw/part.a24.v2.png",
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 9602
  },
  "part.b01": {
   "family": "part",
@@ -1057,6 +1424,182 @@
   ],
   "bytes": 13888
  },
+ "part.b02": {
+  "family": "part",
+  "attempts": [
+   {
+    "file": ".art/apex/raw/part.b02.v1.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a set of short sprint gears, three spur gearwheels stacked. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:21:15.500Z",
+    "status": "accepted"
+   }
+  ],
+  "pick": ".art/apex/raw/part.b02.v1.png",
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 13774
+ },
+ "part.b03": {
+  "family": "part",
+  "attempts": [
+   {
+    "file": ".art/apex/raw/part.b03.v1.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a racing disc brake: a slotted steel disc with a red caliper. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:21:15.517Z",
+    "status": "accepted"
+   }
+  ],
+  "pick": ".art/apex/raw/part.b03.v1.png",
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 12898
+ },
+ "part.b04": {
+  "family": "part",
+  "attempts": [
+   {
+    "file": ".art/apex/raw/part.b04.v1.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a finned aluminium drum brake with its backing plate. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:21:15.522Z",
+    "status": "accepted"
+   }
+  ],
+  "pick": ".art/apex/raw/part.b04.v1.png",
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 14548
+ },
+ "part.b05": {
+  "family": "part",
+  "attempts": [
+   {
+    "file": ".art/apex/raw/part.b05.v1.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a compact finned oil cooler with two braided hoses. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:21:15.527Z",
+    "status": "accepted"
+   }
+  ],
+  "pick": ".art/apex/raw/part.b05.v1.png",
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 16884
+ },
+ "part.b06": {
+  "family": "part",
+  "attempts": [
+   {
+    "file": ".art/apex/raw/part.b06.v1.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a brass header tank with a round filler cap. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:23:28.898Z",
+    "status": "accepted"
+   }
+  ],
+  "pick": ".art/apex/raw/part.b06.v1.png",
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 9514
+ },
+ "part.b07": {
+  "family": "part",
+  "attempts": [
+   {
+    "file": ".art/apex/raw/part.b07.v1.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a large honeycomb radiator core in a painted frame. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:23:28.905Z",
+    "status": "accepted"
+   }
+  ],
+  "pick": ".art/apex/raw/part.b07.v1.png",
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 18094
+ },
+ "part.b08": {
+  "family": "part",
+  "attempts": [
+   {
+    "file": ".art/apex/raw/part.b08.v1.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a curved aluminium slipstream fairing panel for a car nose. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:23:28.912Z",
+    "status": "accepted"
+   }
+  ],
+  "pick": ".art/apex/raw/part.b08.v1.png",
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 7628
+ },
+ "part.b09": {
+  "family": "part",
+  "attempts": [
+   {
+    "file": ".art/apex/raw/part.b09.v1.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a knock-off wheel hub spinner with two ears and a copper mallet. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:23:28.917Z",
+    "status": "accepted"
+   }
+  ],
+  "pick": ".art/apex/raw/part.b09.v1.png",
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 9480
+ },
  "part.b10": {
   "family": "part",
   "attempts": [
@@ -1068,11 +1611,27 @@
     ],
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a clutch assembly: pressure plate and friction disc. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T16:08:09.544Z",
-    "status": "pending"
+    "status": "accepted"
+   },
+   {
+    "file": ".art/apex/raw/part.b10.v2.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a clutch assembly: pressure plate and friction disc. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:25:34.273Z",
+    "status": "rejected",
+    "note": "unrequested repaint of a shipped picture"
    }
   ],
   "pick": ".art/apex/raw/part.b10.v1.png",
-  "status": "pending"
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 16024
  },
  "part.b11": {
   "family": "part",
@@ -1085,11 +1644,27 @@
     ],
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a close-ratio gearbox casing with its gear lever on a gate. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T16:08:09.563Z",
-    "status": "pending"
+    "status": "accepted"
+   },
+   {
+    "file": ".art/apex/raw/part.b11.v2.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a close-ratio gearbox casing with its gear lever on a gate. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:25:34.278Z",
+    "status": "rejected",
+    "note": "unrequested repaint of a shipped picture"
    }
   ],
   "pick": ".art/apex/raw/part.b11.v1.png",
-  "status": "pending"
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 13532
  },
  "part.b12": {
   "family": "part",
@@ -1102,11 +1677,27 @@
     ],
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a riveted aluminium bucket seat with a quilted leather cushion. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T16:08:09.566Z",
-    "status": "pending"
+    "status": "accepted"
+   },
+   {
+    "file": ".art/apex/raw/part.b12.v2.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a riveted aluminium bucket seat with a quilted leather cushion. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:25:34.283Z",
+    "status": "rejected",
+    "note": "unrequested repaint of a shipped picture"
    }
   ],
   "pick": ".art/apex/raw/part.b12.v1.png",
-  "status": "pending"
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 12612
  },
  "part.b13": {
   "family": "part",
@@ -1119,11 +1710,27 @@
     ],
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: coiled braided steel brake lines with brass fittings. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T16:08:09.569Z",
-    "status": "pending"
+    "status": "accepted"
+   },
+   {
+    "file": ".art/apex/raw/part.b13.v2.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: coiled braided steel brake lines with brass fittings. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:25:34.289Z",
+    "status": "rejected",
+    "note": "unrequested repaint of a shipped picture"
    }
   ],
   "pick": ".art/apex/raw/part.b13.v1.png",
-  "status": "pending"
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 16686
  },
  "part.b14": {
   "family": "part",
@@ -1136,11 +1743,27 @@
     ],
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a drilled lightweight flywheel with a ring gear. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T16:10:38.000Z",
-    "status": "pending"
+    "status": "accepted"
+   },
+   {
+    "file": ".art/apex/raw/part.b14.v2.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a drilled lightweight flywheel with a ring gear. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:27:29.598Z",
+    "status": "rejected",
+    "note": "unrequested repaint of a shipped picture"
    }
   ],
   "pick": ".art/apex/raw/part.b14.v1.png",
-  "status": "pending"
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 15154
  },
  "part.b15": {
   "family": "part",
@@ -1153,11 +1776,27 @@
     ],
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a narrow treaded racing tyre on a wire wheel, leaning. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T16:10:38.007Z",
-    "status": "pending"
+    "status": "accepted"
+   },
+   {
+    "file": ".art/apex/raw/part.b15.v2.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a narrow treaded racing tyre on a wire wheel, leaning. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:27:29.601Z",
+    "status": "rejected",
+    "note": "unrequested repaint of a shipped picture"
    }
   ],
   "pick": ".art/apex/raw/part.b15.v1.png",
-  "status": "pending"
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 16268
  },
  "part.b16": {
   "family": "part",
@@ -1170,11 +1809,27 @@
     ],
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a tuned exhaust: four curved header pipes merging into one megaphone. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T16:10:38.012Z",
-    "status": "pending"
+    "status": "accepted"
+   },
+   {
+    "file": ".art/apex/raw/part.b16.v2.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a tuned exhaust: four curved header pipes merging into one megaphone. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:27:29.604Z",
+    "status": "rejected",
+    "note": "unrequested repaint of a shipped picture"
    }
   ],
   "pick": ".art/apex/raw/part.b16.v1.png",
-  "status": "pending"
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 9730
  },
  "part.b17": {
   "family": "part",
@@ -1187,11 +1842,27 @@
     ],
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a small open tin box holding four spark plugs. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T16:10:38.016Z",
-    "status": "pending"
+    "status": "accepted"
+   },
+   {
+    "file": ".art/apex/raw/part.b17.v2.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a small open tin box holding four spark plugs. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:27:29.608Z",
+    "status": "rejected",
+    "note": "unrequested repaint of a shipped picture"
    }
   ],
   "pick": ".art/apex/raw/part.b17.v1.png",
-  "status": "pending"
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 14926
  },
  "part.b18": {
   "family": "part",
@@ -1204,11 +1875,27 @@
     ],
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a round chrome-bezel rev counter dial, needle near the top. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T16:13:01.552Z",
-    "status": "pending"
+    "status": "accepted"
+   },
+   {
+    "file": ".art/apex/raw/part.b18.v2.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a round chrome-bezel rev counter dial, needle near the top. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:29:31.285Z",
+    "status": "rejected",
+    "note": "unrequested repaint of a shipped picture"
    }
   ],
   "pick": ".art/apex/raw/part.b18.v1.png",
-  "status": "pending"
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 11428
  },
  "part.b19": {
   "family": "part",
@@ -1221,11 +1908,27 @@
     ],
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a driving coach’s stopwatch on a lanyard resting on an open notebook. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T16:13:01.555Z",
-    "status": "pending"
+    "status": "accepted"
+   },
+   {
+    "file": ".art/apex/raw/part.b19.v2.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a driving coach’s stopwatch on a lanyard resting on an open notebook. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:29:31.292Z",
+    "status": "rejected",
+    "note": "unrequested repaint of a shipped picture"
    }
   ],
   "pick": ".art/apex/raw/part.b19.v1.png",
-  "status": "pending"
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 14464
  },
  "part.b20": {
   "family": "part",
@@ -1238,11 +1941,27 @@
     ],
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a small rear wing on two short struts, period style. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T16:13:01.559Z",
-    "status": "pending"
+    "status": "accepted"
+   },
+   {
+    "file": ".art/apex/raw/part.b20.v2.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a small rear wing on two short struts, period style. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:29:31.296Z",
+    "status": "rejected",
+    "note": "unrequested repaint of a shipped picture"
    }
   ],
   "pick": ".art/apex/raw/part.b20.v1.png",
-  "status": "pending"
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 6926
  },
  "part.b21": {
   "family": "part",
@@ -1255,11 +1974,27 @@
     ],
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a tall final-drive crown wheel and pinion. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T16:13:01.561Z",
-    "status": "pending"
+    "status": "accepted"
+   },
+   {
+    "file": ".art/apex/raw/part.b21.v2.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a tall final-drive crown wheel and pinion. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:29:31.300Z",
+    "status": "rejected",
+    "note": "unrequested repaint of a shipped picture"
    }
   ],
   "pick": ".art/apex/raw/part.b21.v1.png",
-  "status": "pending"
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 15324
  },
  "part.b22": {
   "family": "part",
@@ -1272,11 +2007,27 @@
     ],
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a throttle pedal with a small kickdown switch and cable. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T16:15:48.367Z",
-    "status": "pending"
+    "status": "accepted"
+   },
+   {
+    "file": ".art/apex/raw/part.b22.v2.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a throttle pedal with a small kickdown switch and cable. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:31:47.832Z",
+    "status": "rejected",
+    "note": "unrequested repaint of a shipped picture"
    }
   ],
   "pick": ".art/apex/raw/part.b22.v1.png",
-  "status": "pending"
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 10490
  },
  "part.b24": {
   "family": "part",
@@ -1289,11 +2040,27 @@
     ],
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a small knitted lucky mascot doll in a scarf, hanging from a string. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T16:15:48.370Z",
-    "status": "pending"
+    "status": "accepted"
+   },
+   {
+    "file": ".art/apex/raw/part.b24.v2.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a small knitted lucky mascot doll in a scarf, hanging from a string. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:31:47.837Z",
+    "status": "rejected",
+    "note": "unrequested repaint of a shipped picture"
    }
   ],
   "pick": ".art/apex/raw/part.b24.v1.png",
-  "status": "pending"
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 12132
  },
  "part.e01": {
   "family": "part",
@@ -1307,10 +2074,25 @@
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a grooved wet-weather racing tyre with deep zigzag channels. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T16:31:18.053Z",
     "status": "pending"
+   },
+   {
+    "file": ".art/apex/raw/part.e01.v2.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a grooved wet-weather racing tyre with deep zigzag channels. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:44:05.586Z",
+    "status": "accepted"
    }
   ],
-  "pick": ".art/apex/raw/part.e01.v1.png",
-  "status": "pending"
+  "pick": ".art/apex/raw/part.e01.v2.png",
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 14872
  },
  "part.e02": {
   "family": "part",
@@ -1324,10 +2106,25 @@
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a small wiper motor with a single chrome wiper arm. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T16:31:18.059Z",
     "status": "pending"
+   },
+   {
+    "file": ".art/apex/raw/part.e02.v2.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a small wiper motor with a single chrome wiper arm. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:44:05.591Z",
+    "status": "accepted"
    }
   ],
-  "pick": ".art/apex/raw/part.e02.v1.png",
-  "status": "pending"
+  "pick": ".art/apex/raw/part.e02.v2.png",
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 10686
  },
  "part.e03": {
   "family": "part",
@@ -1341,10 +2138,25 @@
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: louvred storm vent panels with rain droplets beading. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T16:31:18.064Z",
     "status": "pending"
+   },
+   {
+    "file": ".art/apex/raw/part.e03.v2.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: louvred storm vent panels with rain droplets beading. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:44:05.595Z",
+    "status": "accepted"
    }
   ],
-  "pick": ".art/apex/raw/part.e03.v1.png",
-  "status": "pending"
+  "pick": ".art/apex/raw/part.e03.v2.png",
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 12590
  },
  "part.e04": {
   "family": "part",
@@ -1358,10 +2170,25 @@
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a smooth curved aquaplane guard plate in front of a tyre. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T16:34:00.330Z",
     "status": "pending"
+   },
+   {
+    "file": ".art/apex/raw/part.e04.v2.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a smooth curved aquaplane guard plate in front of a tyre. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:46:12.029Z",
+    "status": "accepted"
    }
   ],
-  "pick": ".art/apex/raw/part.e04.v1.png",
-  "status": "pending"
+  "pick": ".art/apex/raw/part.e04.v2.png",
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 13400
  },
  "part.e05": {
   "family": "part",
@@ -1375,10 +2202,25 @@
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a nozzle spraying a fan of water droplets beside a tyre track. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T16:34:00.337Z",
     "status": "pending"
+   },
+   {
+    "file": ".art/apex/raw/part.e05.v2.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a nozzle spraying a fan of water droplets beside a tyre track. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:46:12.033Z",
+    "status": "accepted"
    }
   ],
-  "pick": ".art/apex/raw/part.e05.v1.png",
-  "status": "pending"
+  "pick": ".art/apex/raw/part.e05.v2.png",
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 12822
  },
  "part.e06": {
   "family": "part",
@@ -1392,10 +2234,25 @@
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a pair of round yellow fog lamps on a bar. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T16:34:00.346Z",
     "status": "pending"
+   },
+   {
+    "file": ".art/apex/raw/part.e06.v2.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a pair of round yellow fog lamps on a bar. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:46:12.038Z",
+    "status": "accepted"
    }
   ],
-  "pick": ".art/apex/raw/part.e06.v1.png",
-  "status": "pending"
+  "pick": ".art/apex/raw/part.e06.v2.png",
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 12286
  },
  "part.e07": {
   "family": "part",
@@ -1409,10 +2266,223 @@
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: two round tunnel lamps glowing white on a small bracket. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T16:34:00.359Z",
     "status": "pending"
+   },
+   {
+    "file": ".art/apex/raw/part.e07.v2.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: two round tunnel lamps glowing white on a small bracket. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:46:12.043Z",
+    "status": "accepted"
    }
   ],
-  "pick": ".art/apex/raw/part.e07.v1.png",
-  "status": "pending"
+  "pick": ".art/apex/raw/part.e07.v2.png",
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 12182
+ },
+ "part.e08": {
+  "family": "part",
+  "attempts": [
+   {
+    "file": ".art/apex/raw/part.e08.v1.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: carburettor jets of different sizes laid out in a row with a small screwdriver. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:48:24.461Z",
+    "status": "accepted"
+   }
+  ],
+  "pick": ".art/apex/raw/part.e08.v1.png",
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 9014
+ },
+ "part.e09": {
+  "family": "part",
+  "attempts": [
+   {
+    "file": ".art/apex/raw/part.e09.v1.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a short-stroke engine block seen from the side, compact and wide. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:48:24.466Z",
+    "status": "accepted"
+   }
+  ],
+  "pick": ".art/apex/raw/part.e09.v1.png",
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 16166
+ },
+ "part.e10": {
+  "family": "part",
+  "attempts": [
+   {
+    "file": ".art/apex/raw/part.e10.v1.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a hill-climb gear set with large low gears. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:48:24.471Z",
+    "status": "accepted"
+   }
+  ],
+  "pick": ".art/apex/raw/part.e10.v1.png",
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 15328
+ },
+ "part.e11": {
+  "family": "part",
+  "attempts": [
+   {
+    "file": ".art/apex/raw/part.e11.v1.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: an engine brake valve assembly on an exhaust manifold. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:48:24.478Z",
+    "status": "accepted"
+   }
+  ],
+  "pick": ".art/apex/raw/part.e11.v1.png",
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 11728
+ },
+ "part.e12": {
+  "family": "part",
+  "attempts": [
+   {
+    "file": ".art/apex/raw/part.e12.v1.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a dented aluminium skid plate with mounting bolts. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:50:30.010Z",
+    "status": "accepted"
+   }
+  ],
+  "pick": ".art/apex/raw/part.e12.v1.png",
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 9448
+ },
+ "part.e13": {
+  "family": "part",
+  "attempts": [
+   {
+    "file": ".art/apex/raw/part.e13.v1.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a pair of long-travel rally coil-over dampers. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:50:30.014Z",
+    "status": "accepted"
+   }
+  ],
+  "pick": ".art/apex/raw/part.e13.v1.png",
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 13980
+ },
+ "part.e14": {
+  "family": "part",
+  "attempts": [
+   {
+    "file": ".art/apex/raw/part.e14.v1.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a pair of rubber mud flaps on steel brackets. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:50:30.019Z",
+    "status": "accepted"
+   }
+  ],
+  "pick": ".art/apex/raw/part.e14.v1.png",
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 8350
+ },
+ "part.e15": {
+  "family": "part",
+  "attempts": [
+   {
+    "file": ".art/apex/raw/part.e15.v1.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a knobbly off-road tyre with chunky blocks of tread. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:50:30.024Z",
+    "status": "accepted"
+   }
+  ],
+  "pick": ".art/apex/raw/part.e15.v1.png",
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 13306
+ },
+ "part.e16": {
+  "family": "part",
+  "attempts": [
+   {
+    "file": ".art/apex/raw/part.e16.v1.png",
+    "refs": [
+     "part.b01",
+     "part.a12"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nParts-catalogue illustration of one isolated period racing-car component: a cylindrical oil-bath dust filter with a mesh top. Three-quarter view from slightly above, lit from the upper left, the object centred and filling about two thirds of the frame, on a plain flat ivory #EDE3CB background with a small flat charcoal shadow beneath it, nothing else in frame. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:51:16.129Z",
+    "status": "accepted"
+   }
+  ],
+  "pick": ".art/apex/raw/part.e16.v1.png",
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 13924
  },
  "poster.ashford": {
   "family": "poster",
@@ -1732,10 +2802,24 @@
     "at": "2026-11-27T15:37:10.923Z",
     "status": "rejected",
     "note": "a copy of sponsor.aurora's watch"
+   },
+   {
+    "file": ".art/apex/raw/press.flat.v2.png",
+    "refs": [
+     "event.morning"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nSquare spot illustration, one compact scene filling the frame edge to edge: press vignette: a close view of a dashboard rev counter, the needle pinned hard against its stop, no numerals on the dial. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:18:59.410Z",
+    "status": "accepted"
    }
   ],
-  "pick": ".art/apex/raw/press.flat.v1.png",
-  "status": "rejected"
+  "pick": ".art/apex/raw/press.flat.v2.png",
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 16700
  },
  "press.holeshot": {
   "family": "paddock",
@@ -2268,11 +3352,16 @@
     ],
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nSquare spot illustration, one compact scene filling the frame edge to edge: driver portrait: a focused young Japanese man racing driver with straight black hair, pulling on his goggles with both hands, head and shoulders. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T15:58:26.325Z",
-    "status": "pending"
+    "status": "accepted"
    }
   ],
   "pick": ".art/apex/raw/rival.arashiro.v2.png",
-  "status": "pending"
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 17656
  },
  "rival.bellini": {
   "family": "paddock",
@@ -2316,11 +3405,16 @@
     ],
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nSquare spot illustration, one compact scene filling the frame edge to edge: driver portrait: an elegant silver-haired French woman racing driver in her fifties, helmet held under one arm, pearl earrings, head and shoulders, three-quarter view facing left. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T15:58:26.341Z",
-    "status": "pending"
+    "status": "accepted"
    }
   ],
   "pick": ".art/apex/raw/rival.delacroix.v2.png",
-  "status": "pending"
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 16746
  },
  "rival.mokoena": {
   "family": "paddock",
@@ -2342,11 +3436,16 @@
     ],
     "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nSquare spot illustration, one compact scene filling the frame edge to edge: driver portrait: a determined Black South African woman racing driver with close-cropped hair, a dust scarf around her neck and goggles round her throat, head and shoulders. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
     "at": "2026-11-27T15:58:26.337Z",
-    "status": "pending"
+    "status": "accepted"
    }
   ],
   "pick": ".art/apex/raw/rival.mokoena.v2.png",
-  "status": "pending"
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 15232
  },
  "rival.ortega": {
   "family": "paddock",
@@ -2605,10 +3704,24 @@
     "at": "2026-11-27T15:34:24.567Z",
     "status": "rejected",
     "note": "a copy of weather.rain"
+   },
+   {
+    "file": ".art/apex/raw/weather.drizzle.v2.png",
+    "refs": [
+     "event.morning"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nSquare spot illustration, one compact scene filling the frame edge to edge: weather vignette: a close view of the curved windscreen and bonnet beaded with fine drizzle, a damp grey circuit blurred beyond, no spray. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:18:59.404Z",
+    "status": "accepted"
    }
   ],
-  "pick": ".art/apex/raw/weather.drizzle.v1.png",
-  "status": "rejected"
+  "pick": ".art/apex/raw/weather.drizzle.v2.png",
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 20736
  },
  "weather.heatwave": {
   "family": "paddock",
@@ -2646,10 +3759,24 @@
     "at": "2026-11-27T15:31:26.649Z",
     "status": "rejected",
     "note": "showed rain and spray"
+   },
+   {
+    "file": ".art/apex/raw/weather.overcast.v2.png",
+    "refs": [
+     "event.morning"
+    ],
+    "prompt": "A mid-century geometric motorsport illustration in the style of a 1966 screenprinted racing poster and period automotive advertising. Bold simplified silhouettes, moderate recognisable mechanical detail, flat colour shapes with two or three tonal shading steps, restrained thin charcoal outlines used sparingly, subtle printed ink grain with slight screenprint texture, generous negative space, light from the upper left. Palette: ivory #EDE3CB, red #B43D32, deep green #254C3D, ochre #D0A34B, petrol blue #486E8A, charcoal #292D2B, with occasional terracotta #BD7858, sage #94A58A and mist #B9C2BF; three to five dominant colours.\n\nSquare spot illustration, one compact scene filling the frame edge to edge: weather vignette: a dry circuit under flat grey layered clouds, soft muted light, no rain, no spray, no puddles. Format: square 1:1.\n\nAvoid: any text, letters, numbers, logos, brand names, watermarks, signatures, frames or borders; photorealism, 3D render, glossy reflections, airbrushed gradients, modern cars or modern aerodynamics, sponsor decals, exaggerated cartoon proportions, heavy grunge, clip art, neon colours.",
+    "at": "2026-11-29T05:18:59.385Z",
+    "status": "accepted"
    }
   ],
-  "pick": ".art/apex/raw/weather.overcast.v1.png",
-  "status": "rejected"
+  "pick": ".art/apex/raw/weather.overcast.v2.png",
+  "status": "accepted",
+  "size": [
+   320,
+   320
+  ],
+  "bytes": 16700
  },
  "weather.rain": {
   "family": "paddock",
