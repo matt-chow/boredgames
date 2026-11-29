@@ -30,7 +30,7 @@ test.describe('the home wheel', () => {
       test.skip(!!process.env.E2E_BASE_URL, 'the ?games fixture exists only on the dev server');
       await page.setViewportSize(size);
       await page.goto('/?games=24');
-      await expect(page.getByRole('navigation', { name: 'All games' }).getByRole('button')).toHaveCount(33); // seven games, coming soon, the bench, 24 samples
+      await expect(page.getByRole('navigation', { name: 'All games' }).getByRole('button')).toHaveCount(35); // two arrows, seven games, coming soon, the bench, 24 samples
       expect(await page.locator('.row').count()).toBeLessThanOrEqual(11);
       await noSideScroll(page);
       const button = page.getByRole('button', { name: 'Open Table: Bohnanza' });
@@ -102,6 +102,40 @@ test.describe('the home wheel', () => {
     await expect(panel).toBeVisible();
     await page.keyboard.press('Escape');
     await expect(button).toBeFocused();
+  });
+
+  test('the rail’s arrows turn one game each, and the keys carry on from there', async ({ page }) => {
+    await page.goto('/');
+    await page.getByRole('button', { name: 'Following game' }).click();
+    await expect(live(page)).toHaveText(/^Kingdom & Commerce, 2 of/);
+    await page.getByRole('button', { name: 'Previous game' }).click();
+    await expect(live(page)).toHaveText(/^Bohnanza, 1 of/);
+    await page.keyboard.press('ArrowDown');
+    await expect(live(page)).toHaveText(/, 2 of/);
+    await expect(page.getByRole('dialog')).toHaveCount(0);
+  });
+
+  test('with nothing focused, the arrow keys and J/K still turn the wheel', async ({ page }) => {
+    await page.goto('/');
+    await page.keyboard.press('ArrowDown');
+    await expect(live(page)).toHaveText(/, 2 of/);
+    await page.evaluate(() => (document.activeElement as HTMLElement).blur());
+    await page.keyboard.press('j');
+    await expect(live(page)).toHaveText(/, 3 of/);
+    await page.evaluate(() => (document.activeElement as HTMLElement).blur());
+    await page.keyboard.press('k');
+    await expect(live(page)).toHaveText(/, 2 of/);
+  });
+
+  test('a burst of mouse-wheel notches turns one game at a time, not one per event', async ({ page }) => {
+    await page.goto('/');
+    // Three notches' worth in one burst, as a fast spin or a high-resolution wheel sends them.
+    await page.locator('.wheel').evaluate((el) => {
+      for (let i = 0; i < 6; i++) el.dispatchEvent(new WheelEvent('wheel', { deltaY: 50, bubbles: true, cancelable: true }));
+    });
+    await expect(live(page)).toHaveText(/, 2 of/);
+    await page.waitForTimeout(500);
+    await expect(live(page)).toHaveText(/, 2 of/);
   });
 
   test('clicking another row only turns to it', async ({ page }) => {

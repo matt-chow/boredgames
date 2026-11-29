@@ -150,8 +150,10 @@ for panels and dialogs. Cards are portrait 5:7 (76 × 106 px at rest).
   drops in, Sealed Correspondence rises from a letter under a seal, Palazzo gathers in with coins, Miners & Saboteurs
   lays a tunnel, Apex '66 rolls three cars into formation). Only the centre shows art, pitch, players, length and
   **Open Table**; its neighbours show title and players/length; further rows show the title. 7, 5 or 3 rows by height.
-  It loops. Wheel, trackpad, swipe and keys turn it, and it snaps in about 300ms; a click on a row only turns to it.
-  The page behind takes a soft glow of the centre game's accent. A rail of dots (a count on narrow screens) shows the
+  It loops. Wheel, trackpad, swipe, the rail's up/down arrows and keys turn it (arrows, W/S, J/K, Page Up/Down,
+  Home/End; they work with nothing focused too), and it snaps in about 300ms; a fast spin of the mouse wheel turns one
+  game at a time. A click on a row only turns to it.
+  The page behind takes a soft glow of the centre game's accent. A rail of dots between the arrows (arrows and a count on narrow screens) shows the
   position. Header, join and up to three active-room chips stay above; every room is behind **All rooms**. A
   Wheel/Gallery switch offers every game as small cover tiles; a tile turns the wheel to that game, carrying the title
   across with a view transition. Phones keep the wheel vertical, stack art over details and fold the rooms into one
