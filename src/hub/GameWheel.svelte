@@ -164,6 +164,8 @@
   // Wheel and trackpad. A mouse wheel clicks one game per notch; a trackpad glides and then settles on the nearest.
   let gesture: 'notch' | 'glide' = 'glide';
   let lastWheel = -1e9;
+  let lastStep = -1e9;
+  let notch = 0;
   let idle = 0;
   function onwheel(e: WheelEvent) {
     if (e.ctrlKey) return; // pinch to zoom stays with the browser
@@ -171,12 +173,24 @@
     const raw = Math.abs(e.deltaY) >= Math.abs(e.deltaX) ? e.deltaY : e.deltaX;
     const dy = raw * (e.deltaMode === 1 ? 40 : e.deltaMode === 2 ? 800 : 1);
     if (!dy) return;
-    if (e.timeStamp - lastWheel > 160) gesture = e.deltaMode !== 0 || Math.abs(dy) >= 50 ? 'notch' : 'glide';
+    if (e.timeStamp - lastWheel > 160) {
+      gesture = e.deltaMode !== 0 || Math.abs(dy) >= 50 ? 'notch' : 'glide';
+      notch = 0;
+    }
     lastWheel = e.timeStamp;
-    if (gesture === 'notch') return step(Math.sign(dy));
+    if (gesture === 'notch') {
+      // A notch is about 100px. A fast spin, or a wheel that splits a notch into many events, still turns one game at a time, a beat apart.
+      notch += dy;
+      if (Math.abs(notch) < 100 || e.timeStamp - lastStep < 140) return;
+      lastStep = e.timeStamp;
+      const by = Math.sign(notch);
+      notch = 0;
+      return step(by);
+    }
     mode = 'wheel';
     moved = true;
-    pos += dy / pitch();
+    // A trackpad needs a longer push than a finger on the screen to turn one game.
+    pos += dy / (pitch() * 1.5);
     // The tail of a glide is drawn toward the nearest game, so it lands rather than stops.
     if (Math.abs(dy) < 4) pos += (Math.round(pos) - pos) * 0.2;
     kick();
@@ -229,8 +243,10 @@
     e.stopPropagation();
   }
 
+  const KEYS: Record<string, number> = { ArrowUp: -1, ArrowLeft: -1, w: -1, k: -1, ArrowDown: 1, ArrowRight: 1, s: 1, j: 1, PageUp: -3, PageDown: 3 };
   function onkeydown(e: KeyboardEvent) {
-    const by = { ArrowUp: -1, ArrowLeft: -1, ArrowDown: 1, ArrowRight: 1, PageUp: -3, PageDown: 3 }[e.key];
+    if (e.altKey || e.ctrlKey || e.metaKey) return;
+    const by = KEYS[e.key.length === 1 ? e.key.toLowerCase() : e.key];
     if (by) {
       e.preventDefault();
       return step(by);
@@ -243,6 +259,19 @@
       e.preventDefault();
       open(games[index]);
     }
+  }
+
+  /** With nothing focused (a fresh page, or after a click on the background), the keys still turn the wheel. */
+  function onwindowkey(e: KeyboardEvent) {
+    if (e.target !== document.body || e.defaultPrevented) return;
+    if (!(KEYS[e.key.length === 1 ? e.key.toLowerCase() : e.key] || e.key === 'Home' || e.key === 'End')) return;
+    wheel?.focus({ preventScroll: true });
+    onkeydown(e);
+  }
+  /** The rail's arrows; focus goes back to the wheel so the keys carry on from there. */
+  function turn(by: number) {
+    step(by);
+    wheel?.focus({ preventScroll: true });
   }
 
   /** Open Table only from a wheel at rest on that game, so a swipe can't launch one. */
@@ -299,6 +328,8 @@
     };
   });
 </script>
+
+<svelte:window onkeydown={onwindowkey} />
 
 <div class="glows" aria-hidden="true">
   {#each near as i (games[i].id)}
@@ -372,11 +403,13 @@
     </div>
 
     <nav class="rail" aria-label="All games">
+      <button class="btn small icon ghost turn" aria-label="Previous game" onclick={() => turn(-1)}><Icon name="chevronUp" /></button>
       <ol>
         {#each games as g, i (g.id)}
           <li><button tabindex="-1" aria-label="Show {g.name}" aria-current={i === index ? 'true' : undefined} onclick={() => show(i)}></button></li>
         {/each}
       </ol>
+      <button class="btn small icon ghost turn" aria-label="Following game" onclick={() => turn(1)}><Icon name="chevronDown" /></button>
       <p class="count num" aria-hidden="true">{index + 1}<span> / {n}</span></p>
     </nav>
     <p class="hint" aria-hidden="true"><span class="fine">Scroll or use ↑ ↓ to turn</span><span class="coarse">Swipe to turn</span></p>
@@ -663,7 +696,7 @@
     flex-direction: column;
     gap: 2px;
   }
-  .rail button {
+  .rail li button {
     display: block;
     width: 20px;
     height: 14px;
@@ -672,7 +705,7 @@
     background: transparent;
     position: relative;
   }
-  .rail button::after {
+  .rail li button::after {
     content: '';
     position: absolute;
     left: 7px;
@@ -685,7 +718,7 @@
       transform var(--dur-2) var(--ease-out),
       opacity var(--dur-2) var(--ease-out);
   }
-  .rail button[aria-current='true']::after {
+  .rail li button[aria-current='true']::after {
     background: var(--ink);
     transform: scale(1.35);
   }
@@ -719,7 +752,10 @@
       display: none;
     }
   }
-  /* Too narrow for a rail beside the wheel: the position is still announced, and the count stays. */
+  .turn {
+    flex: none;
+  }
+  /* Too narrow for a rail beside the wheel: the position is still announced, and the arrows and count sit in a row below it. */
   @media (max-width: 1119px) {
     .rail ol {
       position: absolute;
@@ -734,6 +770,12 @@
       right: 4px;
       transform: translateY(100%);
       padding-top: 6px;
+      flex-direction: row;
+      gap: 4px;
+    }
+    .hint {
+      left: 4px;
+      transform: translateY(100%);
     }
   }
 
