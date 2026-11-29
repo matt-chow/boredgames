@@ -325,56 +325,60 @@ const roundMask = Buffer.from(`<svg width="${W}" height="${H}"><rect width="${W}
 const border = (extra = '') => Buffer.from(`<svg width="${W}" height="${H}">${extra}<rect x="2" y="2" width="${W - 4}" height="${H - 4}" rx="12.5" fill="none" stroke="#1a120c" stroke-width="4"/></svg>`);
 
 /**
- * What an action does, as a large badge in the corner the painting leaves clear: the tool with a red cross (break) or
- * a teal tick (fix), or a glyph of its own. Drawn on the same dark disc as the tool badges, in a 96 box.
+ * What an action does, as a big badge across the top right: a cream disc ringed in the action's band colour, holding
+ * the tool with a red cross (break) or a teal tick (fix), or a glyph of its own. Bold ink shapes in a 96 box, so the
+ * badge still reads when the card is small in the hand.
  */
 const CREAM = '#efe3c8';
-const st = (w, c = CREAM) => `fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"`;
-const arrowHead = (x, y, deg) => `<path d="M-7 -7L0 0L-7 7" transform="translate(${x} ${y}) rotate(${deg})" ${st(5)}/>`;
+const st = (w, c = INK) => `fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"`;
+const ink = (w = 4) => `stroke="${INK}" stroke-width="${w}" stroke-linejoin="round"`;
+const arrowHead = (x, y, deg) => `<path d="M-9 -9L0 0L-9 9" transform="translate(${x} ${y}) rotate(${deg})" ${st(7)}/>`;
 const GLYPH = {
   // Look at a hidden destination.
-  survey: `<path d="M14 48Q48 16 82 48Q48 80 14 48Z" fill="${INK}" ${st(5).replace('fill="none" ', '')}/><circle cx="48" cy="48" r="12" fill="#e0ac3c"/><circle cx="48" cy="48" r="5" fill="${INK}"/>`,
+  survey: `<path d="M12 48Q48 14 84 48Q48 82 12 48Z" fill="#fff8e6" ${ink(6)}/><circle cx="48" cy="48" r="15" fill="#e0ac3c" ${ink(4)}/><circle cx="48" cy="48" r="6" fill="${INK}"/>`,
   // Rock comes down on a tunnel.
-  caveIn: `<path d="M48 14V36" ${st(6)}/>${arrowHead(48, 38, 90)}<ellipse cx="33" cy="64" rx="14" ry="11" fill="#8d9296" stroke="${INK}" stroke-width="3"/><ellipse cx="62" cy="66" rx="15" ry="11" fill="#8d9296" stroke="${INK}" stroke-width="3"/><ellipse cx="48" cy="52" rx="11" ry="9" fill="#c3c7ca" stroke="${INK}" stroke-width="3"/>`,
+  caveIn: `<path d="M48 10V34" ${st(8)}/>${arrowHead(48, 37, 90)}<ellipse cx="31" cy="66" rx="16" ry="12" fill="#8d9296" ${ink()}/><ellipse cx="64" cy="67" rx="16" ry="12" fill="#8d9296" ${ink()}/><ellipse cx="48" cy="52" rx="13" ry="10" fill="#c3c7ca" ${ink()}/>`,
   // A coin taken away.
-  theft: `<circle cx="38" cy="58" r="17" fill="#e0ac3c" stroke="${INK}" stroke-width="3"/><circle cx="38" cy="58" r="10" fill="none" stroke="#6e4c12" stroke-width="2.5"/><path d="M50 38Q58 22 74 22" ${st(6)}/>${arrowHead(76, 22, 0)}`,
+  theft: `<circle cx="36" cy="60" r="21" fill="#e0ac3c" ${ink(5)}/><circle cx="36" cy="60" r="12" fill="none" stroke="#6e4c12" stroke-width="3.5"/><path d="M48 34Q58 16 78 18" ${st(8)}/>${arrowHead(80, 18, 0)}`,
   // A lock against the Pickpocket.
-  guard: `<path d="M36 46V36A12 12 0 0 1 60 36V46" ${st(7)}/><rect x="28" y="44" width="40" height="32" rx="5" fill="#e0ac3c" stroke="${INK}" stroke-width="3"/><circle cx="48" cy="57" r="4.5" fill="${INK}"/><path d="M48 59V67" stroke="${INK}" stroke-width="4" stroke-linecap="round"/>`,
+  guard: `<path d="M33 46V34A15 15 0 0 1 63 34V46" ${st(9)}/><rect x="24" y="44" width="48" height="38" rx="6" fill="#e0ac3c" ${ink(5)}/><circle cx="48" cy="59" r="6" fill="${INK}"/><path d="M48 62V72" stroke="${INK}" stroke-width="6" stroke-linecap="round"/>`,
   // Two hands of cards change places.
-  swapHands: `<rect x="22" y="34" width="20" height="30" rx="3" fill="#e2d1ac" stroke="${INK}" stroke-width="3"/><rect x="54" y="34" width="20" height="30" rx="3" fill="#e2d1ac" stroke="${INK}" stroke-width="3"/><path d="M30 28Q48 12 64 26" ${st(5)}/>${arrowHead(66, 28, 40)}<path d="M66 70Q48 86 32 72" ${st(5)}/>${arrowHead(30, 70, 220)}`,
+  swapHands: `<rect x="16" y="32" width="26" height="36" rx="4" fill="#e2d1ac" ${ink()}/><rect x="54" y="32" width="26" height="36" rx="4" fill="#3c679c" ${ink()}/><path d="M28 24Q48 6 68 22" ${st(7)}/>${arrowHead(70, 24, 45)}<path d="M68 76Q48 92 28 78" ${st(7)}/>${arrowHead(26, 76, 225)}`,
   // Look at a player's role.
-  inspect: `<circle cx="42" cy="42" r="17" fill="#3c679c" fill-opacity=".45" ${st(6).replace('fill="none" ', '')}/><path d="M55 55L74 74" ${st(10, '#a0743f')}/>`,
+  inspect: `<path d="M56 56L80 80" ${st(16)}/><path d="M56 56L80 80" ${st(10, '#a0743f')}/><circle cx="40" cy="40" r="22" fill="#9cc3e6" ${ink(8)}/><path d="M28 34A13 13 0 0 1 38 25" ${st(4, '#fff')}/>`,
   // A role badge exchanged for another.
-  swapRole: `<path d="M48 31L52.7 41.5L64 42.6L55.5 50.2L58 61.4L48 55.6L38 61.4L40.5 50.2L32 42.6L43.3 41.5Z" fill="#e0ac3c" stroke="${INK}" stroke-width="2.5"/><path d="M22 52A26 26 0 1 0 30 28" ${st(5)}/>${arrowHead(31, 27, 230)}`,
+  swapRole: `<path d="M48 26L54.5 40.5L70 42L58.3 52.4L61.8 68L48 60L34.2 68L37.7 52.4L26 42L41.5 40.5Z" fill="#e0ac3c" ${ink(4)}/><path d="M16 54A32 32 0 1 0 26 24" ${st(7)}/>${arrowHead(27, 23, 225)}`,
   // Bars across a player.
-  trap: `${[28, 42, 56, 70].map((x) => `<path d="M${x} 20V76" ${st(6, '#c3c7ca')}/>`).join('')}<path d="M22 32H74M22 64H74" ${st(5, '#8d9296')}/>`,
+  trap: `<rect x="16" y="16" width="64" height="64" rx="4" fill="#5a4a3e" ${ink(5)}/>${[30, 43, 56, 69].map((x) => `<path d="M${x - 2} 16V80" ${st(7)}/>`).join('')}<path d="M16 34H80M16 62H80" ${st(6)}/>`,
   // A rope pulls a player up and out.
-  free: `<ellipse cx="48" cy="64" rx="20" ry="11" ${st(6, '#c9a36a')}/><ellipse cx="48" cy="64" rx="10" ry="5" ${st(4, '#c9a36a')}/><path d="M48 54V20" ${st(6)}/>${arrowHead(48, 18, -90)}`,
+  free: `<ellipse cx="48" cy="68" rx="26" ry="13" ${st(11)}/><ellipse cx="48" cy="68" rx="26" ry="13" ${st(6, '#c9a36a')}/><path d="M48 58V20" ${st(8)}/>${arrowHead(48, 16, -90)}`,
 };
-const toolInner = (t, broken) => {
-  const svg = readFileSync(`public/art/mines/${TOOL_FILE[t]}${broken ? 'Broken' : ''}.svg`, 'utf8');
-  return svg.slice(svg.indexOf('<g'), svg.lastIndexOf('</g>') + 4);
+const TOOL = {
+  pick: `<path d="M58 34L22 76" ${st(14)}/><path d="M58 34L22 76" ${st(8, '#a0743f')}/><path d="M22 34Q46 10 78 30Q58 24 50 26Q34 26 22 34Z" fill="#8d9296" ${ink(5)}/>`,
+  lamp: `<path d="M38 26Q48 10 58 26" ${st(5)}/><path d="M30 34H66L60 24H36Z" fill="#e0ac3c" ${ink(4)}/><rect x="32" y="34" width="32" height="38" rx="4" fill="#ffd77a" ${ink(5)}/><path d="M48 42Q56 54 48 64Q40 54 48 42Z" fill="#e8742c" ${ink(2.5)}/><rect x="28" y="72" width="40" height="8" rx="2" fill="#e0ac3c" ${ink(4)}/>`,
+  cart: `<path d="M24 38L36 26L46 34L58 24L70 36Z" fill="#e0ac3c" ${ink(3.5)}/><path d="M14 36H82L74 66H22Z" fill="#a0743f" ${ink(5)}/><path d="M18 46H78" ${st(3.5)}/><circle cx="34" cy="70" r="9" fill="#8d9296" ${ink(4.5)}/><circle cx="62" cy="70" r="9" fill="#8d9296" ${ink(4.5)}/>`,
 };
 const PIP = {
-  break: `<circle cx="74" cy="74" r="17" fill="#a8432c" stroke="${INK}" stroke-width="3"/><path d="M67 67L81 81M81 67L67 81" ${st(5)}/>`,
-  fix: `<circle cx="74" cy="74" r="17" fill="#3f7a74" stroke="${INK}" stroke-width="3"/><path d="M66 74L72 80L83 68" ${st(5)}/>`,
+  break: `<circle cx="73" cy="73" r="20" fill="#a8432c" ${ink(4)}/><path d="M65 65L81 81M81 65L65 81" ${st(7, CREAM)}/>`,
+  fix: `<circle cx="73" cy="73" r="20" fill="#3f7a74" ${ink(4)}/><path d="M63 73L70 80L83 66" ${st(7, CREAM)}/>`,
 };
-const disc = (body) =>
-  `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96"><circle cx="48" cy="48" r="45" fill="#4d3a2a" stroke="#1a120c" stroke-width="3"/><circle cx="48" cy="48" r="40" fill="none" stroke="#c9b48a" stroke-width="3"/>${body}</svg>`;
+const disc = (ring, body, pip = '') =>
+  `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96"><circle cx="48" cy="48" r="45" fill="${CREAM}" stroke="${ring}" stroke-width="5"/><circle cx="48" cy="48" r="47" fill="none" stroke="${INK}" stroke-width="2"/><clipPath id="in"><circle cx="48" cy="48" r="42"/></clipPath><g clip-path="url(#in)">${body}</g>${pip}</svg>`;
 
 /** The SVG badges for an action: one per tool it names, or its own glyph. */
 export function actionBadges(kind) {
   const tools = ACTION[kind]?.tools;
-  if (!tools) return GLYPH[kind] ? [disc(GLYPH[kind])] : [];
+  if (!tools) return GLYPH[kind] ? [disc(bandOf(kind), GLYPH[kind])] : [];
   const act = kind.startsWith('break') ? 'break' : 'fix';
-  // The tool badges draw at 0.62 of their disc; here the tool fills it, nudged clear of the pip.
-  return tools.map((t) => disc(`<g transform="translate(45 48) scale(1.3) translate(-48 -48)">${toolInner(t, act === 'break')}</g>` + PIP[act]));
+  // The tool sits up and left of the pip, and a broken one tilts.
+  const at = act === 'break' ? 'translate(-6 -6) rotate(-14 48 48)' : 'translate(-6 -6)';
+  return tools.map((t) => disc(bandOf(kind), `<g transform="${at}">${TOOL[t]}</g>`, PIP[act]));
 }
 
 async function icons(kind) {
   const badges = actionBadges(kind);
-  const size = badges.length > 1 ? 72 : 84;
-  return Promise.all(badges.map(async (b, i) => ({ input: await sharp(Buffer.from(b), { density: 192 }).resize(size, size).png().toBuffer(), left: W - 8 - size - i * (size + 4), top: 36 })));
+  const size = badges.length > 1 ? 108 : 124;
+  return Promise.all(badges.map(async (b, i) => ({ input: await sharp(Buffer.from(b), { density: 288 }).resize(size, size).png().toBuffer(), left: W - 6 - size - i * (size + 4), top: 6 })));
 }
 
 function overlay(p) {
