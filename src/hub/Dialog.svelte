@@ -13,7 +13,8 @@
   });
 </script>
 
-<dialog bind:this={el} class:wide onclose={() => (open = false)} onclick={(e) => e.target === el && (open = false)} aria-labelledby={titleId}>
+<!-- Escape cancels at once, but the close event comes a task later: a late one must not shut a dialog reopened since. -->
+<dialog bind:this={el} class:wide oncancel={() => (open = false)} onclose={() => !el.open && (open = false)} onclick={(e) => e.target === el && (open = false)} aria-labelledby={titleId}>
   <div class="inner">
     <header>
       <h2 id={titleId}>{title}</h2>
