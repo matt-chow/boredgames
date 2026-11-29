@@ -381,6 +381,12 @@ refused. Staging, the dev server and the tests still have it (D53). Checked on a
   - Production `0c44c073-41a6-46e6-83ac-24fb49cf796e`: all three `mines.spec.ts` tests pass; Dead Drop is still absent.
   - To roll back, return to `0564a063-b84d-4bd1-916a-281f3be87179`.
 
+### Miners & Saboteurs v1.4.2: bigger action badges (2026-11-28)
+
+- **Badges you can read at a glance.** The action badges are now cream discs half the card wide (124px; 108px each on
+  the two-tool fixes), ringed in the action's band colour, with bold redrawn tools and glyphs and a larger cross or
+  tick. They overlap the top band. Art only.
+
 ### Miners & Saboteurs v1.4.1: action badges, practice table (2026-11-28)
 
 - **Action badges.** Every action card now carries an 84px badge top right (72px each for the two-tool fixes) that
