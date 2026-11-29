@@ -1,6 +1,6 @@
 # Progress
 
-Last updated 2026-11-20.
+Last updated 2026-11-28.
 
 ## Milestones
 
@@ -19,6 +19,7 @@ Last updated 2026-11-20.
 | M11 Sealed Correspondence v1.0 | Done | Court deduction card game, Classic (16 cards, 2–4) and Expanded (21 cards, 2–6). See SEALED.md |
 | M12 Palazzo v1.0 | Done | Original hidden-influence bluffing game for 2–6 people, five roles, server-timed response windows. See PALAZZO.md |
 | M13 Apex '66 | Staging (feat/apex66) | Original card-driven racing game. See APEX.md, APEX_MILESTONES.md and the section below |
+| M14 Home page v2.0 | Staging (main) | The banner list is now a vertical game wheel with per-game fan choreography, a gallery view, active-room chips and an All rooms dialog. Geometry and spring in `src/hub/wheel.ts` (unit tested), wheel in `GameWheel.svelte`, gallery in `GameGallery.svelte`; `tests/e2e/home.spec.ts` covers fit at six sizes, looping, keys, row clicks, drag-not-launching, persistence and the gallery; other specs open games through `openGame`. Not done: the "Gilded Whispers" choreography maps to Palazzo and there is no "Minimalist Poker" game, so it has none. Dialogs reopen reliably after Escape: a late native `close` event no longer shuts one opened since (`Dialog.svelte`). Navigation: up/down arrows on the rail, the keys also work with nothing focused (plus W/S, J/K), and a mouse wheel turns at most one game per notch-sized push, a beat apart; trackpads glide a third slower |
 
 ## Apex '66 (2026-11-26, on `feat/apex66`)
 
@@ -35,6 +36,7 @@ Last updated 2026-11-20.
 | A8 | Done: `npm run balance:apex` (alias `measure:apex`) writes APEX_BALANCE.md: seeded races per circuit, module setting, grid size, AI level and risk, rivals; storage for a full 5-race championship (state peak about 53 KB) |
 | A9 | Done: check, 1280 unit tests and the browser suite pass; staging deploy (https://boredgames-staging.mchowcl.workers.dev, version 696a84b1) and the Apex browser tests pass against it. Production not deployed |
 | A11 Playtest fixes (2026-11-27) | Done: the grid introduction is a full-screen sheet (it spilled out of the board over the gear lever); on a desk the table fits one screen (hand beside the instruments, side panel scrolls), and on a phone the table scrolls with the dashboard under the board; the board frames the circuit's own bounds instead of the whole poster page, and zooms to 6×; race settings lead the lobby with mode buttons and circuit picture tiles (custom calendars add by tile). Second pass: the fanned hand is sized to fit its row at any width, so no card hangs off-screen; the desk layout pins the board and side panel to their grid cells so the dashboard never falls below the fold, and short or narrow windows scroll the page (the narrow board is capped at 55% of the screen height) |
+| A12 v1.3 rules and turns (2026-11-27, `feat/apex-v1.3`) | Done: rules audit (APEX_COMPLIANCE.md); turn-by-turn resolution with move, react (cool, boost, catch-up), slipstream offer, one corner check and Finish turn, each confirmed by the server (AX-TURN-1..7); spins give Stress; the race runs until every car finishes; Strain renamed Heat; state version 2 with migration, v1 replays play through the frozen `race-v1.ts`. UI: turn bar beside the hand, Cool by hand, speed/distance ranges and risk, min/max ghost, billboards, round history, sequential car motion with a speed setting and Skip car animations, finished cars stay on the board. Deferred: APEX_V1_4_BACKLOG.md |
 | A10 Painted art | **Painted, audit pending.** 147 Codex-painted pictures accepted (APEX_ART_BIBLE.md, ASSETS.md, `data/apex-art-manifest.json`), 154 WebPs, 3.4 MB in `public/art/apex`: all 8 driving cards, 8 posters, 18 scenery props, the car and 8 liveries, cover, trophy, school, 6 sponsors, 16 events, 8 rivals, all 10 press, all 6 weathers and all 63 upgrades. Every painted slot the game uses now has its picture; the card back, module emblems and table texture stay unpainted by design (APEX_ART_BIBLE.md). The manifest had 36 shipped upgrades and the 3 shipped rival repaints as pending, so a family `generate` repainted them and `build` dropped the rivals; they are now marked accepted on what shipped. The whole-catalogue audit sheet is still to do |
 
 ## Kingdom & Commerce: five expansions (2026-11-20)
@@ -378,6 +380,30 @@ refused. Staging, the dev server and the tests still have it (D53). Checked on a
   - Staging `cc3d3a64-08fe-4ae2-8142-19137c542ef3`: `mines.spec.ts` and `home.spec.ts` pass against it (10 passed).
   - Production `0c44c073-41a6-46e6-83ac-24fb49cf796e`: all three `mines.spec.ts` tests pass; Dead Drop is still absent.
   - To roll back, return to `0564a063-b84d-4bd1-916a-281f3be87179`.
+
+### Miners & Saboteurs v1.4.2: bigger action badges (2026-11-28)
+
+- **Badges you can read at a glance.** The action badges are now cream discs half the card wide (124px; 108px each on
+  the two-tool fixes), ringed in the action's band colour, with bold redrawn tools and glyphs and a larger cross or
+  tick. They overlap the top band. Art only.
+
+### Miners & Saboteurs v1.4.1: action badges, practice table (2026-11-28)
+
+- **Action badges.** Every action card now carries an 84px badge top right (72px each for the two-tool fixes) that
+  says what it does: the tool with a red cross or teal tick, or a glyph of its own for the nine other actions
+  (`actionBadges` in `mines-paint.mjs`). Art only.
+- **Practice table could not start (MS-CFG2).** Practise with bots seats one bot, but the room always opened on
+  Classic Mining (3–10 players), so the host saw every mode but the chosen one dimmed and a Start that would not go.
+  The room now builds its default config from the seats it is created with, and Miners opens a two-seat table on the
+  Prospector Duel.
+
+### Miners & Saboteurs v1.4: one card back, Codex card faces (2026-11-28)
+
+- **One back.** Face-down gold and coal destinations now show the deck's card back, in both the tabletop and the deep
+  mine view. The separate destination back (`goalBack`) and its deep SVG are gone.
+- **Repainted faces.** The 7 roles, 18 actions, deck and role backs and 3 rewards were repainted with Codex's image
+  tool from one shared ligne claire prompt, with the Miner as the style reference (`scripts/art/codex.mjs`,
+  `mines-paint.mjs paint`). The tunnels and destinations are unchanged. No rule, card or state changed.
 
 ### Miners & Saboteurs v1.3: painted card faces (2026-11-13)
 
