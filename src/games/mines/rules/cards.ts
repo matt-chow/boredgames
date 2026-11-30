@@ -189,9 +189,14 @@ export const EXPANDED_TOKENS = 32;
 /** Small badges stay crisp vector icons; every card face is a painting (scripts/art/mines-paint.mjs). */
 const BADGES = new Set(['nugget', 'crystal', 'toolPick', 'toolLamp', 'toolCart', 'toolPickBroken', 'toolLampBroken', 'toolCartBroken']);
 
-/** Card art lives here, one file per kind: classic tabletop and the immersive mine. */
-export const artOf = (kind: string) => `/art/mines/${kind}.${BADGES.has(kind) ? 'svg' : 'webp'}`;
-export const deepArtOf = (kind: string) => `/art/mines/deep/${kind}.svg`;
+/**
+ * Card art lives here, one file per kind: classic tabletop and the immersive mine. A build tags each URL with a hash of
+ * the art, so new art is fetched at once despite the day-long /art/* cache (public/_headers); scripts and tests get the
+ * bare path.
+ */
+const V = typeof __MINES_ART__ === 'string' && __MINES_ART__ ? `?v=${__MINES_ART__}` : '';
+export const artOf = (kind: string) => `/art/mines/${kind}.${BADGES.has(kind) ? 'svg' : 'webp'}${V}`;
+export const deepArtOf = (kind: string) => `/art/mines/deep/${kind}.svg${V}`;
 
 /** Every kind with art, for the art script and the asset test. */
 export const ART_KINDS: string[] = [
