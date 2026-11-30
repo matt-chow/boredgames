@@ -8,13 +8,13 @@
   };
   export const SUIT_NAME: Record<string, string> = { c: 'clubs', d: 'diamonds', h: 'hearts', s: 'spades' };
   export const RANK_NAME: Record<string, string> = { T: 'ten', J: 'jack', Q: 'queen', K: 'king', A: 'ace' };
-  export const rankText = (r: string) => (r === 'T' ? '10' : r);
   export const cardName = (c: string) => `${RANK_NAME[c[0]] ?? c[0]} of ${SUIT_NAME[c[1]]}`;
 </script>
 
 <script lang="ts">
   import { onMount } from 'svelte';
   import { ms } from './prefs.svelte';
+  import { rankText } from './text';
 
   /**
    * One card, face up (`card`, like 'Qh') or face down. `reveal` turns it over once, `reveal` ms after it first

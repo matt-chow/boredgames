@@ -30,7 +30,7 @@ function checkView(s: PState) {
   for (let viewer = -1; viewer < s.n; viewer++) {
     const v = project(s, viewer < 0 ? null : viewer);
     // Cards shown at earlier showdowns are public; only this hand's lines and result can leak this hand's cards.
-    const from = v.log.findLastIndex((l) => l.t === 'hand');
+    const from = v.log.map((l) => l.t).lastIndexOf('hand');
     const text = JSON.stringify({ ...v, log: v.log.slice(Math.max(0, from)), result: s.phase === 'between' ? v.result : null });
     expect(text).not.toMatch(/"(deck|rng)"/);
     const shown = new Set(v.players.flatMap((p) => p.shown ?? []));

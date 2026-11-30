@@ -222,7 +222,7 @@ function bet(s: PState, seat: number, a: Extract<PAction, { turn: number }>, now
     if (!o.canCall) return refuse('illegal', 'There is nothing to call.');
     post(s, seat, o.toCall);
   } else {
-    const to = a.to;
+    const to = (a as { to: number }).to;
     if (!o.canRaise) return refuse('illegal', s.bet ? 'You may not raise now.' : 'You may not bet now.');
     if (!Number.isInteger(to) || to < o.minTo || to > o.maxTo)
       return refuse('illegal', `${s.bet ? 'Raise' : 'Bet'} to between ${o.minTo} and ${o.maxTo}.`);
