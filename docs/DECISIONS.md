@@ -378,3 +378,20 @@ sponsors, events, drivers and art; nothing is taken from any published racing ga
 grid of up to 8 cars from 1–6 people), absent drivers pause the table rather than being replaced by the room, and two
 optional room hooks came with it: a per-game retention period and a host-only delete. See APEX.md and
 APEX_ARCHITECTURE.md.
+
+### D58. A game may take settings and new seats mid-game
+Hold'em is a continuous table, so stakes change and friends sit down while it runs. Two optional module hooks came
+with it, and other games leave them unset. With `meta.liveConfig` and `reconfigure(state, config)`, the room accepts
+`config` during play: it checks the change with `sanitizeConfig` and `validateConfig` as in the lobby, then hands it to
+the game. With `meta.lateJoin` and `addSeat(state, now)`, someone may take a free seat during play. The seat is
+appended, so every seat number already in the state keeps its meaning. Neither hook can change who the host is, and
+a game without them refuses both requests exactly as before.
+
+### D59. Hold'em uses play chips only, shows every live hand, and is offered in staging first
+No real money, purchase or prize is involved: chips are a number in the room, and a rebuy is free. A table built for
+friends, not a casino, so it skips missed-blind and dead-button rules and has no mucking at the showdown. Every live
+hand is turned up, because the server can't trust a client to offer the choice fairly. An absent person is never bet
+for: after 30 seconds the room sits them out and checks or folds. The look is original: a modernist table in Forest
+Green with ivory and brass, or Graphite with ivory and silver. Geometric suits, typographic courts and CSS chips mean
+the game has no raster art. Inside this game the felt's metal (brass or silver) takes `--sprout`'s role (D26). The
+felt is a per-device preference, not a room setting. See POKER.md.
