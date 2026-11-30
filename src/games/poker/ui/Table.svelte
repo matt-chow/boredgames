@@ -236,7 +236,7 @@
   });
 
   // ---- Seat controls --------------------------------------------------------------------------------------------------
-  const canRebuy = $derived(!!mine && view.config.rebuy && mine.stack < view.config.buyIn && view.phase !== 'over');
+  const canRebuy = $derived(!!mine && view.config.rebuy && mine.stack + mine.total < view.config.buyIn && view.phase !== 'over');
   const sitToggle = () => mine && act({ type: 'sitout', on: !mine.sitOut });
   const rebuyToggle = () => mine && act({ type: 'rebuy', on: !mine.rebuy });
 
@@ -738,7 +738,7 @@
     flex-direction: column;
     align-items: center;
     gap: 2px;
-    width: 96px;
+    width: 124px;
     transition: opacity var(--dur-3) var(--ease-out);
   }
   .cards {
@@ -1192,6 +1192,18 @@
     }
     .seat {
       width: 78px;
+    }
+    /* A narrower board keeps clear of the side seats; the deck moves above the pot. */
+    .board :global(.pk-card),
+    .slot {
+      --w: 38px;
+      width: 38px;
+    }
+    .deck {
+      right: auto;
+      left: 50%;
+      top: -58px;
+      transform: translate(-50%, -50%) rotate(90deg);
     }
     .badge {
       grid-template-columns: minmax(0, 1fr);
