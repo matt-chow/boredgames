@@ -103,6 +103,7 @@ test('two people play hands through the UI: legal buttons only, raise-to wording
     if (Date.now() > deadline) throw new Error('hands stalled');
     await noFacesAtSeats(a.page);
     await noFacesAtSeats(b.page);
+    if (await a.page.locator('.seat:not(.me) .pk-card .face').count()) await shot(a.page, 'poker-showdown');
     if (!(await step([a, b]))) await a.page.waitForTimeout(200);
   }
   // Chips are conserved in every view sent: 2,000 between two people.
