@@ -1,0 +1,66 @@
+/*
+ * Hold'em's look: a quiet modernist card table, not a casino. Two felts, chosen per device (prefs.felt):
+ * Forest is deep green with ivory and brass; Graphite is near-black with ivory and silver. The metal takes the role
+ * of the signal colour inside this game only ("legal, your move"), as D26 allows.
+ */
+[data-game-theme='poker'] {
+  --ground-0: #0b1511;
+  --ground-1: #10201a;
+  --ground-2: #152a22;
+  --ground-3: #1c362c;
+  --rim: #2b4a3d;
+  --rim-hi: #44685a;
+  --ink: #f4efe2;
+  --ink-2: #d2cdbf;
+  --ink-3: #9caa9f;
+  --sprout: #cfae66;
+  --sprout-ink: #12201a;
+  --sprout-dim: rgb(207 174 102 / 0.18);
+  --warn: #e8907a;
+  --coin: #cfae66;
+  --coin-ink: #12201a;
+
+  --pk-felt: #17402f;
+  --pk-felt-hi: #1f5540;
+  --pk-felt-lo: #0e2a1f;
+  --pk-rail: #0b1712;
+  --pk-metal: #cfae66;
+  --pk-metal-hi: #e8cf94;
+  --pk-ivory: #f6f1e4;
+  --pk-ink: #1d211f;
+  --pk-red: #b3392b;
+  --pk-back: #1f4d3a;
+  --pk-sans: 'Avenir Next', Avenir, 'Segoe UI', system-ui, sans-serif;
+  --pk-num: 'Avenir Next', 'Segoe UI', system-ui, sans-serif;
+}
+
+:root[data-pk-felt='graphite'] [data-game-theme='poker'],
+[data-game-theme='poker'][data-felt='graphite'] {
+  --ground-0: #0c0d0e;
+  --ground-1: #131416;
+  --ground-2: #1a1c1f;
+  --ground-3: #23262a;
+  --rim: #33373c;
+  --rim-hi: #4d535a;
+  --ink-3: #9aa0a6;
+  --sprout: #c9ced4;
+  --sprout-ink: #131416;
+  --sprout-dim: rgb(201 206 212 / 0.16);
+  --coin: #c9ced4;
+  --coin-ink: #131416;
+
+  --pk-felt: #2a2d31;
+  --pk-felt-hi: #363a3f;
+  --pk-felt-lo: #1c1e21;
+  --pk-rail: #0e0f10;
+  --pk-metal: #c9ced4;
+  --pk-metal-hi: #eef1f4;
+  --pk-back: #3a3f46;
+}
+
+body:has([data-game-theme='poker']:not([data-fan])) {
+  background: #10201a;
+}
+:root[data-pk-felt='graphite'] body:has([data-game-theme='poker']:not([data-fan])) {
+  background: #131416;
+}

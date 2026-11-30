@@ -11,6 +11,7 @@ import { guide as deadDrop } from '../src/games/deaddrop/ui/guide';
 import { guide as mines } from '../src/games/mines/ui/guide';
 import { guideFor as sealedGuide } from '../src/games/sealed/ui/guide';
 import { guide as palazzo } from '../src/games/palazzo/ui/guide';
+import { guide as poker } from '../src/games/poker/ui/guide';
 import { GRACE_MS, MemoryStore, RoomCore } from '../src/server/core';
 import { blockText, searchGuide, type GuideDoc } from '../src/hub/guide';
 import { make, ok } from './bohnanza/helpers';
@@ -20,7 +21,7 @@ const textOf = (doc: GuideDoc) => doc.levels.flatMap((l) => l.sections.flatMap((
 const defOf = (key: string) => RULES.cards.find((c) => c.key === key)!;
 
 describe('guide structure', () => {
-  for (const doc of [beans, kingdom, deadDrop, mines, sealedGuide('classic'), sealedGuide('expanded'), palazzo]) {
+  for (const doc of [beans, kingdom, deadDrop, mines, sealedGuide('classic'), sealedGuide('expanded'), palazzo, poker]) {
     it(`GUIDE-1: ${doc.title} has the three levels, unique ids and no empty sections`, () => {
       expect(doc.levels.map((l) => l.id)).toEqual(['quick', 'full', 'rules']);
       const ids = doc.levels.flatMap((l) => l.sections.map((s) => s.id));
