@@ -10,3 +10,6 @@ declare const __DECK_BENCH__: boolean;
  * can be hosted. Its rules stay registered either way, so a room that already exists still loads.
  */
 declare const __DEAD_DROP__: boolean;
+
+/** A hash of the Miners card art in a build, empty on a dev server (see vite.config.ts). */
+declare const __MINES_ART__: string;

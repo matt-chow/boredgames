@@ -337,6 +337,12 @@ refused. Staging, the dev server and the tests still have it (D53). Checked on a
   - Production `0c44c073-41a6-46e6-83ac-24fb49cf796e`: all three `mines.spec.ts` tests pass; Dead Drop is still absent.
   - To roll back, return to `0564a063-b84d-4bd1-916a-281f3be87179`.
 
+### Miners & Saboteurs v1.4.4: new art shows at once after a deploy (2026-11-29)
+
+- **Versioned art URLs.** /art/* is cached for a day (public/_headers), so players kept old card faces after the badge
+  changes. A build now tags every Miners art URL with a hash of public/art/mines (`?v=…`, vite.config.ts); changed art
+  gets new URLs, unchanged art stays cached. Dev server, tests and art scripts keep bare paths.
+
 ### Miners & Saboteurs v1.4.3: action badges at half that size (2026-11-29)
 
 - The v1.4.2 badges covered too much of the painting; they are now 62px (54px each on the two-tool fixes), same
