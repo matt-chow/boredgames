@@ -377,7 +377,7 @@ export function actionBadges(kind) {
 
 async function icons(kind) {
   const badges = actionBadges(kind);
-  const size = badges.length > 1 ? 108 : 124;
+  const size = badges.length > 1 ? 54 : 62;
   return Promise.all(badges.map(async (b, i) => ({ input: await sharp(Buffer.from(b), { density: 288 }).resize(size, size).png().toBuffer(), left: W - 6 - size - i * (size + 4), top: 6 })));
 }
 
