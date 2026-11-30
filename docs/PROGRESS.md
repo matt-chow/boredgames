@@ -383,6 +383,8 @@ refused. Staging, the dev server and the tests still have it (D53). Checked on a
 
 ### Miners & Saboteurs v1.4.4: new art shows at once after a deploy (2026-11-29)
 
+- **Released to production (2026-11-29)** from `release/mines-prod`: the production commit (0c644c1) plus only the
+  Miners commits since (v1.3 faces through these versioned URLs). Apex, Kingdom Cards and the home wheel stay staging-only.
 - **Versioned art URLs.** /art/* is cached for a day (public/_headers), so players kept old card faces after the badge
   changes. A build now tags every Miners art URL with a hash of public/art/mines (`?v=…`, vite.config.ts); changed art
   gets new URLs, unchanged art stays cached. Dev server, tests and art scripts keep bare paths.
