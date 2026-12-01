@@ -263,22 +263,35 @@ export class RoomCore {
       players: this.seats.length,
       maxPlayers: this.game.meta.maxPlayers,
       member,
-      joinable: member || (this.meta.status === 'lobby' && this.seats.length < this.game.meta.maxPlayers),
+      joinable: member || (this.joinOpen && this.seats.length < this.game.meta.maxPlayers),
     };
+  }
+
+  /** New people may take a seat: in the lobby, or mid-game in a game that seats latecomers. */
+  private get joinOpen() {
+    return this.meta.status === 'lobby' || (this.meta.status === 'playing' && !!this.game.meta.lateJoin && !!this.game.addSeat);
+  }
+
+  /** The host may change settings: in the lobby, or mid-game in a game that takes them live. */
+  private get configOpen() {
+    return this.meta.status === 'lobby' || (this.meta.status === 'playing' && !!this.game.meta.liveConfig && !!this.game.reconfigure);
   }
 
   /** Take a seat (or return the caller's existing seat). */
   join(nameRaw: unknown, th: string): number {
     const existing = this.seatOf(th);
     if (existing >= 0) return existing;
-    if (this.meta.status !== 'lobby') throw new RoomError('started', 'This game has already started.', 409);
+    if (!this.joinOpen) throw new RoomError('started', 'This game has already started.', 409);
     if (this.seats.length >= this.game.meta.maxPlayers) throw new RoomError('full', 'This room is full.', 409);
     const name = normalizeName(nameRaw);
     if (!name) throw new RoomError('bad-name', 'Enter a display name (1–20 characters).');
     if (this.seats.some((s) => s.name.toLowerCase() === name.toLowerCase()))
       throw new RoomError('name-taken', 'Someone in this room already uses that name.', 409);
+    const late = this.meta.status === 'playing';
+    // A late seat is appended, so every seat number already in the game state keeps its meaning.
+    if (late) this.state = this.game.addSeat!(this.getState(), this.opts.now());
     this.seats.push({ th, name, joinedAt: this.opts.now() });
-    this.commit('join', this.seats.length - 1, {}, { seats: true });
+    this.commit('join', this.seats.length - 1, {}, { seats: true, ...(late ? { state: true } : {}) });
     return this.seats.length - 1;
   }
 
@@ -311,7 +324,7 @@ export class RoomCore {
       ...(this.opts.experiments && g.editions?.length ? { editions: g.editions } : {}),
       configError,
       canStart: this.meta.status === 'lobby' && !configError && this.mayManage(seat, connected),
-      canConfigure: this.meta.status === 'lobby' && this.mayManage(seat, connected),
+      canConfigure: this.configOpen && this.mayManage(seat, connected),
       canAddBot: this.meta.status === 'lobby' && !!g.bot && n < g.meta.maxPlayers && this.mayManage(seat, connected),
       ...(g.meta.readyCheck ? { ready: this.meta.ready ?? [] } : {}),
       canUndo:
@@ -410,7 +423,7 @@ export class RoomCore {
         return [];
       }
       case 'config': {
-        if (this.meta.status !== 'lobby') throw new RoomError('started', 'Settings are fixed once the game starts.');
+        if (!this.configOpen) throw new RoomError('started', 'Settings are fixed once the game starts.');
         this.requireManage(seat, connected);
         const c = msg.config;
         if (!c || typeof c !== 'object' || Array.isArray(c)) throw new RoomError('bad-request', 'Invalid options.');
@@ -424,8 +437,14 @@ export class RoomCore {
         // Never accept an option that can't be played (e.g. the Duel).
         for (const o of this.game.options)
           if (o.unavailableReason && next[o.key]) throw new RoomError('unavailable', o.unavailableReason);
+        const live = this.meta.status === 'playing';
+        if (live) {
+          const problem = this.game.validateConfig(next, this.seats.length);
+          if (problem) throw new RoomError('bad-config', problem);
+          this.state = this.game.reconfigure!(this.getState(), next);
+        }
         this.meta.config = next;
-        this.commit('config', seat, clean, {});
+        this.commit('config', seat, clean, live ? { state: true } : {});
         return [];
       }
       case 'start': {

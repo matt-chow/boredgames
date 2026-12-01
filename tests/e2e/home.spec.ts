@@ -30,7 +30,7 @@ test.describe('the home wheel', () => {
       test.skip(!!process.env.E2E_BASE_URL, 'the ?games fixture exists only on the dev server');
       await page.setViewportSize(size);
       await page.goto('/?games=24');
-      await expect(page.getByRole('navigation', { name: 'All games' }).getByRole('button')).toHaveCount(35); // two arrows, seven games, coming soon, the bench, 24 samples
+      await expect(page.getByRole('navigation', { name: 'All games' }).getByRole('button')).toHaveCount(36); // two arrows, eight games, coming soon, the bench, 24 samples
       expect(await page.locator('.row').count()).toBeLessThanOrEqual(11);
       await noSideScroll(page);
       const button = page.getByRole('button', { name: 'Open Table: Bohnanza' });

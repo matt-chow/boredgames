@@ -20,6 +20,10 @@ export interface GameMeta {
   graceMs?: number;
   /** Every seat must mark itself ready in the lobby before the game can start. */
   readyCheck?: boolean;
+  /** The host may change settings while the game runs; the room hands them to `reconfigure`. */
+  liveConfig?: boolean;
+  /** People may take a free seat while the game runs; the room adds it through `addSeat`. */
+  lateJoin?: boolean;
 }
 
 /** A toggleable option shown in the room setup UI. */
@@ -106,6 +110,10 @@ export interface GameModule<Config = unknown, State = unknown, Action = unknown,
   wakeAt?(state: State): number | null;
   /** How long the room keeps a started game after its last change, when the game wants other than the default. */
   retainMs?(state: State, status: 'playing' | 'over'): number | undefined;
+  /** Take new settings mid-game, for a game with `meta.liveConfig`. Must not mutate `state`. */
+  reconfigure?(state: State, config: Config): State;
+  /** Append a seat for someone joining mid-game, for a game with `meta.lateJoin`. Must not mutate `state`. */
+  addSeat?(state: State, now: number): State;
   /** Upgrade persisted state from an older `stateVersion`. */
   migrate?(state: unknown, fromVersion: number): State;
 }

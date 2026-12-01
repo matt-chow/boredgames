@@ -60,6 +60,7 @@ are unit-tested without a Workers runtime.
 - **projection:** `project(state, viewer)` builds the only data a seat ever receives.
 - **terminal state and scoring:** `isOver`, `results`.
 - **persistence upgrades:** optional `migrate(state, fromVersion)`.
+- **live tables:** optional `reconfigure` and `addSeat`, switched on by `meta.liveConfig` and `meta.lateJoin` (D58).
 - **computer players:** optional `bot(view, standIn?)`; `standIn` is true when the bot covers an absent person. It returns candidate actions, best first, and a delay; it
   receives only the bot seat's projection, so it cannot see hidden cards.
 - **UI registration:** one lazy entry in `GAME_UI`. Each table receives `{ conn, room }`. The hub lists games from
@@ -239,6 +240,20 @@ optional hooks, which other games leave unset:
 
 The client works out the countdown as `deadline - view.at - (Date.now() - received)`, which only measures elapsed time
 on the device and never compares the two clocks. See PALAZZO.md and D56.
+
+## Hold'em
+
+Hold'em (`src/games/poker`) is a plain `GameModule` with a bot, built as a continuous table. It added two optional
+hooks (D58): `liveConfig` + `reconfigure` take the host's settings during play, queued by the game for the next deal,
+and `lateJoin` + `addSeat` append a seat for someone arriving mid-game. It also uses `tick`/`wakeAt` to deal the next
+hand when the pause ends and to act for a seat whose timer ran out.
+
+Every betting move carries the turn it answers (PK-NET1), so the module sets `simultaneous` and the room needn't refuse a
+move for a version that moved on. A history row keeps only the kind of move. The table (`ui/Table.svelte`) renders the
+confirmed view only. Cards and chips fly with `motion.ts` between snapshots of confirmed state (deal from the deck, bets
+from seats into the pot, payouts back to winners), and board and showdown reveals are timed after the view arrives.
+Before a payout is shown, stacks are drawn without the winnings. A Skip button, reduced motion and the speed preference
+all change only presentation. See POKER.md, D58 and D59.
 
 ## Miners & Saboteurs
 
