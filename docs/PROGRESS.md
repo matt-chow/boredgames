@@ -22,6 +22,15 @@ Last updated 2026-11-30.
 | M14 Home page v2.0 | Staging (main) | The banner list is now a vertical game wheel with per-game fan choreography, a gallery view, active-room chips and an All rooms dialog. Geometry and spring in `src/hub/wheel.ts` (unit tested), wheel in `GameWheel.svelte`, gallery in `GameGallery.svelte`; `tests/e2e/home.spec.ts` covers fit at six sizes, looping, keys, row clicks, drag-not-launching, persistence and the gallery; other specs open games through `openGame`. Not done: the "Gilded Whispers" choreography maps to Palazzo and there is no "Minimalist Poker" game, so it has none. Dialogs reopen reliably after Escape: a late native `close` event no longer shuts one opened since (`Dialog.svelte`). Navigation: up/down arrows on the rail, the keys also work with nothing focused (plus W/S, J/K), and a mouse wheel turns at most one game per notch-sized push, a beat apart; trackpads glide a third slower |
 | M15 Hold'em v1.0 | Staging (main), version 3cd0254a | No-Limit Texas Hold'em for 2–8, continuous table with play chips, rebuys, sit-out, live stakes and late seats (D58, D59). Rules with IDs in POKER.md; 31 rule, room and simulation tests (`tests/poker`); browser tests in `tests/e2e/poker.spec.ts` (heads-up play through the UI, raise-to controls, frame leak checks, 8 seats on phone and desktop in both felts). Not done: sounds, flight timing and the Skip button were checked by eye only, not measured; no 60 FPS measurement for this table |
 
+## Miners & Saboteurs: roles dealt as printed (2026-12-01)
+
+- **MS-C-ROLE2, MS-X-ROLE2 reverted to the printed deal.** The forced "at least one saboteur" swap is gone; roles come
+  straight from the shuffled pool, so a round can seat none. Measured over 500 classic deals per count, before the
+  change, 5+ players already seated 2–4 saboteurs; 3–4 players only ever had one because the pool holds one.
+- **Hold to read a hand card.** On touch, holding a card in your hand for about half a second shows its picture, name and
+  text above the hand until the finger lifts or starts a drag; the hold does not select the card. Mouse users keep the
+  hover title. Covered in MS-E2E-3 on the phone seat.
+
 ## Apex '66 (2026-11-26, on `feat/apex66`)
 
 | Milestone | Status |

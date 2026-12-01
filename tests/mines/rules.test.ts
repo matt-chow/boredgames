@@ -573,19 +573,26 @@ describe('MS-AWAY: stand-ins', () => {
   });
 });
 
-describe('MS-ROLE2: someone is always a saboteur', () => {
+describe('MS-ROLE2: roles are dealt straight from the pool', () => {
   const tally = (l: (Role | null)[]) => l.reduce<Record<string, number>>((a, r) => ((a[r ?? '-'] = (a[r ?? '-'] ?? 0) + 1), a), {});
 
-  it('MS-C-ROLE2, MS-X-ROLE2: every classic and expanded deal seats a saboteur, and the pool keeps its make-up', () => {
+  it('MS-C-ROLE2, MS-X-ROLE2: deals keep the pool make-up, can seat no saboteur, and seat every saboteur count the pool allows', () => {
     for (const [mode, from] of [['classic', 3], ['expanded', 2]] as const)
-      for (let n = from; n <= 10; n++)
-        for (let i = 0; i < 60; i++) {
+      for (let n = from; n <= 10; n++) {
+        const seen = new Set<number>();
+        const pool = mode === 'classic' ? { miner: CLASSIC_POOL[n][0], saboteur: CLASSIC_POOL[n][1] } : Object.fromEntries(EXPANDED_ROLES);
+        for (let i = 0; i < 400; i++) {
           const g = new Game(n, { mode }, `role-${mode}-${n}-${i}`);
           const dealt = g.s.seats.map((x) => x.role);
-          expect(dealt).toContain('saboteur');
-          const pool = mode === 'classic' ? { miner: CLASSIC_POOL[n][0], saboteur: CLASSIC_POOL[n][1] } : Object.fromEntries(EXPANDED_ROLES);
+          seen.add(dealt.filter((r) => r === 'saboteur').length);
           expect(tally([...dealt, ...g.s.spareRoles])).toEqual(pool);
         }
+        // Classic hides one role, so the deal seats all saboteurs or one fewer; expanded hides more.
+        const most = Math.min(pool.saboteur, n);
+        const least = Math.max(0, pool.saboteur - (mode === 'classic' ? 1 : 15 - n));
+        for (let k = least; k <= most; k++) expect(seen, `${mode} ${n}p seats ${k}`).toContain(k);
+        expect(Math.max(...seen)).toBe(most);
+      }
   });
 
   it('MS-D-ROLE: the duel still deals no roles', () => {

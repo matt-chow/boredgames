@@ -60,15 +60,9 @@ function startRound(s: MState, first: number, now: number) {
         ? [...Array(CLASSIC_POOL[s.n][0]).fill('miner'), ...Array(CLASSIC_POOL[s.n][1]).fill('saboteur')]
         : EXPANDED_ROLES.flatMap(([r, c]) => Array<Role>(c).fill(r));
     shuffle(s.rng, pool);
+    // MS-C-ROLE2, MS-X-ROLE2: deal straight from the pool, as printed. A round may seat no saboteur.
     roles = pool.slice(0, s.n);
     s.spareRoles = pool.slice(s.n);
-    // MS-C-ROLE2, MS-X-ROLE2: someone at the table is always a saboteur. If none was dealt, one dealt role trades places
-    // with a set-aside saboteur, so the pool and its hidden leftovers keep their make-up.
-    if (!roles.includes('saboteur')) {
-      const i = randInt(s.rng, s.n);
-      const j = s.spareRoles.indexOf('saboteur');
-      [roles[i], s.spareRoles[j]] = [s.spareRoles[j], roles[i]!];
-    }
   }
   const size = handSize(s.config, s.n);
   s.seats.forEach((x, i) => {

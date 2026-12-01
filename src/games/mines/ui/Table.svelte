@@ -156,6 +156,29 @@
     p.then((r) => r?.ok || release());
     return true;
   }
+
+  // ---- Touch has no hover title: holding a hand card shows its text until the finger lifts or starts a drag ----------
+  let peek = $state<Card | null>(null);
+  let peeked = false;
+  function press(e: PointerEvent, c: Card) {
+    grab(e, c);
+    if (e.pointerType === 'mouse') return;
+    const { clientX: sx, clientY: sy, pointerId: id } = e;
+    const timer = setTimeout(() => ((peek = c), (peeked = true)), 450);
+    const stop = (ev: PointerEvent) => {
+      if (ev.pointerId !== id || (ev.type === 'pointermove' && Math.hypot(ev.clientX - sx, ev.clientY - sy) < 6)) return;
+      clearTimeout(timer);
+      peek = null;
+      // The click that follows a hold must not select the card.
+      setTimeout(() => (peeked = false), 0);
+      removeEventListener('pointermove', stop);
+      removeEventListener('pointerup', stop);
+      removeEventListener('pointercancel', stop);
+    };
+    addEventListener('pointermove', stop);
+    addEventListener('pointerup', stop);
+    addEventListener('pointercancel', stop);
+  }
   function handKeys(e: KeyboardEvent) {
     if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
     const li = (e.currentTarget as HTMLElement).closest('li');
@@ -556,13 +579,22 @@
               {#each me.hand as c, i (c.id)}
                 {@const on = sel.includes(c.id)}
                 {@const f = fan(i)}
-                <li data-card="h{c.id}" data-anchor="h{c.id}" style:--r="{f.r}deg" style:--y="{f.y}px" onpointerdown={(e) => grab(e, c)}>
-                  <button class="card" class:on class:ok={playable(c)} aria-pressed={on} title="{nameOf(c.kind)}: {textOf(c.kind)}" onclick={() => consumeDragClick() || toggle(c.id)} onkeydown={handKeys}>
+                <li data-card="h{c.id}" data-anchor="h{c.id}" style:--r="{f.r}deg" style:--y="{f.y}px" onpointerdown={(e) => press(e, c)} oncontextmenu={(e) => e.preventDefault()}>
+                  <button class="card" class:on class:ok={playable(c)} aria-pressed={on} title="{nameOf(c.kind)}: {textOf(c.kind)}" onclick={() => consumeDragClick() || peeked || toggle(c.id)} onkeydown={handKeys}>
                     <img src={artOf(c.kind)} alt={nameOf(c.kind)} class:rot={on && tunnel?.id === c.id && rot === 1} draggable="false" />
                   </button>
                 </li>
               {/each}
             </ul>
+            {#if peek}
+              <div class="peek" role="tooltip">
+                <img src={artOf(peek.kind)} alt="" draggable="false" />
+                <div>
+                  <strong>{nameOf(peek.kind)}</strong>
+                  {#if textOf(peek.kind)}<p>{textOf(peek.kind)}</p>{/if}
+                </div>
+              </div>
+            {/if}
             {#if myTurn}
               <div class="bar">
                 {#if one}<p class="what"><strong>{nameOf(one.kind)}</strong> {textOf(one.kind)}</p>{/if}
@@ -924,6 +956,48 @@
   }
   :global(body.dragging) .card {
     transition: none;
+  }
+  .cards li {
+    -webkit-touch-callout: none;
+    user-select: none;
+  }
+  .peek {
+    position: absolute;
+    left: 50%;
+    bottom: calc(100% + 8px);
+    width: min(340px, calc(100% - 32px));
+    translate: -50% 0;
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    padding: 8px;
+    font-size: 13px;
+    color: var(--ink);
+    background: var(--ground-1);
+    border: 1px solid var(--rim);
+    border-radius: var(--r-sm, 4px);
+    box-shadow: 0 8px 20px rgb(0 0 0 / 0.45);
+    pointer-events: none;
+    z-index: 6;
+    animation: peek-in 140ms var(--ease-out, ease-out);
+  }
+  .still .peek {
+    animation: none;
+  }
+  @keyframes peek-in {
+    from {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+  }
+  .peek img {
+    width: 48px;
+    height: 72px;
+    flex: none;
+  }
+  .peek p {
+    margin: 2px 0 0;
+    color: var(--ink-2);
   }
   /* ---- Deck and discards, by the board ---- */
   .boardwrap {
