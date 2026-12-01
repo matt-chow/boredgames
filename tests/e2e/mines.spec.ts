@@ -180,6 +180,17 @@ test('MS-E2E-3: the tabletop in Expanded: fans, deck, turn, activity and chat, d
   await a.page.getByRole('radio', { name: 'All' }).click();
   await b.page.getByRole('button', { name: /^Mine$/ }).click();
 
+  // Holding a hand card on the phone shows its name and text until the finger lifts.
+  const held = b.page.locator('.hand .cards li').first();
+  const heldName = (await held.locator('img').getAttribute('alt'))!;
+  const box = (await held.boundingBox())!;
+  const touch = { pointerType: 'touch', pointerId: 7, isPrimary: true, button: 0, bubbles: true, clientX: box.x + box.width / 2, clientY: box.y + box.height / 2 };
+  await held.dispatchEvent('pointerdown', touch);
+  await expect(b.page.locator('.hand .peek')).toContainText(heldName);
+  await shot(b, 'hold-peek');
+  await b.page.evaluate((t) => dispatchEvent(new PointerEvent('pointerup', t)), touch);
+  await expect(b.page.locator('.hand .peek')).toHaveCount(0);
+
   // Play until Dot has dragged a card onto the discard pile, then a few more moves.
   let dragged = false;
   const end = Date.now() + 60_000;

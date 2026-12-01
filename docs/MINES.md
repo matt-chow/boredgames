@@ -82,8 +82,8 @@ The registry in `cards.ts` is the single source for the rules, the encyclopedia,
 ## Classic pay (MS-C-ROLE1, MS-C-HAND1, MS-C-DRAFT\*, MS-C-PAY\*)
 
 - **MS-C-ROLE1.** The role pool holds one more card than there are players. The one left over stays hidden.
-- **MS-C-ROLE2.** Every round deals at least one saboteur. If the shuffle seats none, one dealt role (chosen at
-  random) trades places with a set-aside saboteur. The pool keeps its make-up, and the leftover stays hidden.
+- **MS-C-ROLE2.** Roles are dealt straight from the shuffled pool, as in the printed rules. A round seats every
+  saboteur in the pool or one fewer, so with 3–4 players it may seat none.
 
   | Players | Miners | Saboteurs |
   |---|---|---|
@@ -109,8 +109,7 @@ The registry in `cards.ts` is the single source for the rules, the encyclopedia,
 
 - **MS-X-SETUP1.** Each round, 10 cards are set aside unseen and every player is dealt 6.
 - **MS-X-ROLE1.** Roles are dealt from 15: green 4, blue 4, saboteur 3, foreman 1, opportunist 1, seeker 2.
-- **MS-X-ROLE2.** The deal seats at least one saboteur, as MS-C-ROLE2. This is the deal only: a role swap later in
-  the round may leave the table with none.
+- **MS-X-ROLE2.** Roles are dealt straight from the shuffled 15, as MS-C-ROLE2. A round may seat no saboteur.
 
 **Who wins**
 
@@ -224,8 +223,8 @@ tested. Nothing was added that the brief does not imply.
 | Discarding two cards to clear a card in front of you | Expanded only | MS-X-THEFT2 |
 | A destination is reached while other neighbours do not match it | The destination is placed turned to meet the tunnel that reached it. Other neighbours are ignored. | MS-GEO5 |
 | Unreached destinations at round end | They stay face down and are never sent to clients. | MS-ROOM8 |
-| Classic dry round with no saboteur dealt | Nobody is paid. Since MS-C-ROLE2 a deal always seats a saboteur, so this only covers staged games. | MS-C-PAY3 |
-| A round deals no saboteur | One dealt role trades places with a set-aside saboteur, at random | MS-C-ROLE2, MS-X-ROLE2 |
+| Classic dry round with no saboteur dealt | Nobody is paid. | MS-C-PAY3 |
+| A round deals no saboteur | Allowed, as printed. The deal is not adjusted | MS-C-ROLE2, MS-X-ROLE2 |
 | Placing outside the starting area | Allowed only when no tunnel card in hand fits inside. Action cards don't count. | MS-GEO7 |
 | Classic reward cards run out in a long game | A fresh set is shuffled in. This is a shortcut, noted in the code. | — |
 | Who opens later rounds, in every mode including the Duel | The player after whoever played last | MS-TURN4 |
