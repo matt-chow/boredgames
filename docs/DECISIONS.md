@@ -395,3 +395,9 @@ for: after 30 seconds the room sits them out and checks or folds. The look is or
 Green with ivory and brass, or Graphite with ivory and silver. Geometric suits, typographic courts and CSS chips mean
 the game has no raster art. Inside this game the felt's metal (brass or silver) takes `--sprout`'s role (D26). The
 felt is a per-device preference, not a room setting. See POKER.md.
+
+### D60. Apex '66 and Hold'em are offered in staging only, like Dead Drop
+At the owner's request (2026-12-01), production builds leave Apex '66 and Hold'em out of the hub and out of the games
+the server will host. D53's flag now covers a list, `STAGING_ONLY_GAMES` in `src/shared/protocol.ts`, behind
+`__STAGING_GAMES__` (vite.config.ts). The dev server, the tests and staging builds keep all three. Their rules stay
+registered, so a room that already exists in production still opens.

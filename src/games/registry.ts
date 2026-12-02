@@ -1,4 +1,5 @@
 import type { AnyGameModule } from '../engine/types';
+import { STAGING_ONLY_GAMES } from '../shared/protocol';
 import { apex } from './apex';
 import { bohnanza } from './bohnanza';
 import { clockwork } from './clockwork';
@@ -25,7 +26,9 @@ export const GAMES: Record<string, AnyGameModule> = {
 };
 
 /** Games offered in the hub UI (the tally module is a test fixture). */
-export const LISTED_GAMES = ['bohnanza', 'clockwork', ...(__DEAD_DROP__ ? ['deaddrop'] : []), 'mines', 'sealed', 'palazzo', 'apex', 'poker'];
+export const LISTED_GAMES = ['bohnanza', 'clockwork', 'deaddrop', 'mines', 'sealed', 'palazzo', 'apex', 'poker'].filter(
+  (id) => __STAGING_GAMES__ || !STAGING_ONLY_GAMES.includes(id),
+);
 
 /** Games a new room may be created for: the listed ones, plus the deck bench on a bench dev server. */
 export const HOSTABLE_GAMES = __DECK_BENCH__ ? [...LISTED_GAMES, deckbench.meta.id] : LISTED_GAMES;
