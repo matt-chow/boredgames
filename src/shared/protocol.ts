@@ -8,6 +8,8 @@ import type { OptionDescriptor, PlayerResult } from '../engine/types';
 export const CODE_ALPHABET = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789';
 export const CODE_LENGTH = 6;
 export const MAX_NAME = 20;
+/** Games listed and hostable on dev and staging only, not in production builds (D53, D60). */
+export const STAGING_ONLY_GAMES = ['deaddrop', 'apex', 'poker'];
 
 export function normalizeCode(raw: string): string | null {
   const c = String(raw ?? '')

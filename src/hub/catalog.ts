@@ -1,4 +1,5 @@
 import type { Component } from 'svelte';
+import { STAGING_ONLY_GAMES } from '../shared/protocol';
 import type { GuideDoc } from './guide';
 
 /**
@@ -209,4 +210,4 @@ export const CATALOG: CatalogEntry[] = ([
     howTo: [],
     settings: [],
   },
-] satisfies CatalogEntry[]).filter((g) => __DEAD_DROP__ || g.id !== 'deaddrop');
+] satisfies CatalogEntry[]).filter((g) => __STAGING_GAMES__ || !STAGING_ONLY_GAMES.includes(g.id));
